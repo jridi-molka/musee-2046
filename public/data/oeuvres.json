@@ -1,0 +1,28 @@
+[
+  {
+    "id": "arn-messager",
+    "titre": "Vaccins à ARN messager",
+    "annee": 2020,
+    "salle": "sante",
+    "type": "decouverte",
+    "epoque": "reel",
+    "resume": "Une nouvelle technologie de vaccin mise au point en moins d'un an.",
+    "texte": "Pendant la pandémie de Covid-19, les premiers vaccins à ARN messager ont été autorisés fin 2020. Ils donnent aux cellules les instructions pour fabriquer une protéine du virus, ce qui entraîne le système immunitaire. Cette technologie, étudiée depuis des décennies, a valu le prix Nobel de médecine 2023 à Katalin Karikó et Drew Weissman.",
+    "acteurs": "Katalin Karikó, Drew Weissman, BioNTech, Moderna",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "id": "fusion-reseau",
+    "titre": "Première centrale à fusion sur le réseau",
+    "annee": 2041,
+    "salle": "climat",
+    "type": "invention",
+    "epoque": "futur",
+    "resume": "Pour la première fois, l'énergie des étoiles alimente des foyers.",
+    "texte": "Souvenir de 2046 : une centrale à fusion nucléaire injecte de l'électricité dans le réseau de façon continue. Fruit de décennies de coopération internationale, elle produit une énergie abondante sans émission de CO2 et presque sans déchets durables. Aujourd'hui, en 2026, la fusion reste au stade expérimental.",
+    "acteurs": "Collaboration scientifique internationale (imaginée)",
+    "image": "",
+    "alt": ""
+  }
+]

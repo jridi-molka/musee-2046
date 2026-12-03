@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sante",
+    "nom": "Salle Santé",
+    "couleur": "#6ee7b7",
+    "intro": "Les découvertes qui ont soigné, protégé et prolongé la vie."
+  },
+  {
+    "id": "espace",
+    "nom": "Salle Espace",
+    "couleur": "#7cc4ff",
+    "intro": "Les missions et les inventions qui nous ont rapprochés des étoiles."
+  },
+  {
+    "id": "climat",
+    "nom": "Salle Climat",
+    "couleur": "#a3e635",
+    "intro": "Les solutions qui ont aidé l'Humanité à préserver sa planète."
+  },
+  {
+    "id": "numerique",
+    "nom": "Salle Numérique",
+    "couleur": "#c4a7ff",
+    "intro": "Les technologies qui ont changé notre façon de communiquer et de penser."
+  },
+  {
+    "id": "societe",
+    "nom": "Salle Société",
+    "couleur": "#ffd166",
+    "intro": "Les aventures humaines et collectives qui ont fait avancer le monde."
+  }
+]
