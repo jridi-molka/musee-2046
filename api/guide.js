@@ -1,6 +1,26 @@
 // api/guide.js : fonction serverless Vercel
 import oeuvres from "../public/data/oeuvres.json" with { type: "json" };
 const MAX_QUESTION = 300;
+
+const LIMITE = 10;
+const FENETRE_MS = 60_000;
+const compteurs = new Map();
+
+function tropDAppels(ip) {
+  const maintenant = Date.now();
+  const recents = (compteurs.get(ip) ?? []).filter(
+    (t) => maintenant - t < FENETRE_MS
+  );
+  if (recents.length >= LIMITE) {
+    compteurs.set(ip, recents);
+    return true;
+  }
+  recents.push(maintenant);
+  compteurs.set(ip, recents);
+  return false;
+}
+
+
 const PROMPT_SYSTEME =
   "Tu es le Guide du musée. Tu réponds uniquement à partir des fiches fournies. " +
   "Si l'information n'y est pas, dis-le. " +
@@ -50,6 +70,14 @@ function formaterFiches(fiches) {
 export default async function handler(req, res) {
   if (req.method !== "POST") {
     return res.status(405).json({ error: "Méthode non autorisée" });
+  }
+    const ip = String(req.headers?.["x-forwarded-for"] ?? "local")
+    .split(",")[0]
+    .trim();
+  if (tropDAppels(ip)) {
+    return res
+      .status(429)
+      .json({ error: "Trop de questions, réessaie dans une minute" });
   }
 
   const question = String(req.body?.question ?? "").trim();
