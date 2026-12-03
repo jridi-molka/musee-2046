@@ -1,32 +1,5 @@
+
 [
-  {
-    "id": "sante",
-    "nom": "Santé",
-    "couleur": "#FF6B8A",
-    "intro": "Ici, des maladies que l'on croyait invincibles ont commencé à reculer."
-  },
-  {
-    "id": "espace",
-    "nom": "Espace",
-    "couleur": "#152532",
-    "intro": "Levez les yeux : en quarante ans, le ciel est devenu un lieu d'aventures partagées."
-  },
-  {
-    "id": "climat",
-    "nom": "Climat",
-    "couleur": "#6E6D5E",
-    "intro": "Rien n'était gagné, et pourtant des femmes et des hommes ont refusé d'abandonner."
-  },
-  {
-    "id": "numerique",
-    "nom": "Numérique",
-    "couleur": "#38D6E8",
-    "intro": "Le meilleur du numérique : des outils qui ouvrent, protègent et font comprendre."
-  },
-  {
-    "id": "societe",
-    "nom": "Société",
-    "couleur": "#FFC857",
-    "intro": "Les plus belles inventions sont parfois des façons nouvelles de vivre ensemble."
-  }
+  { "id": "sante", "nom": "Santé", "couleur": "#00f0ff", "intro": "Santé : les fragments du vivant." },
+  { "id": "espace", "nom": "Espace", "couleur": "#7b5cff", "intro": "Espace : les fragments de l'ailleurs." }
 ]
