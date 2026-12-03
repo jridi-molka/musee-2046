@@ -1,28 +1,32 @@
 [
-  {
-    "id": "arn-messager",
-    "titre": "Vaccins à ARN messager",
-    "annee": 2020,
-    "salle": "sante",
-    "type": "decouverte",
-    "epoque": "reel",
-    "resume": "Une nouvelle technologie de vaccin mise au point en moins d'un an.",
-    "texte": "Pendant la pandémie de Covid-19, les premiers vaccins à ARN messager ont été autorisés fin 2020. Ils donnent aux cellules les instructions pour fabriquer une protéine du virus, ce qui entraîne le système immunitaire. Cette technologie, étudiée depuis des décennies, a valu le prix Nobel de médecine 2023 à Katalin Karikó et Drew Weissman.",
-    "acteurs": "Katalin Karikó, Drew Weissman, BioNTech, Moderna",
-    "image": "",
-    "alt": ""
-  },
-  {
-    "id": "fusion-reseau",
-    "titre": "Première centrale à fusion sur le réseau",
-    "annee": 2041,
-    "salle": "climat",
-    "type": "invention",
-    "epoque": "futur",
-    "resume": "Pour la première fois, l'énergie des étoiles alimente des foyers.",
-    "texte": "Souvenir de 2046 : une centrale à fusion nucléaire injecte de l'électricité dans le réseau de façon continue. Fruit de décennies de coopération internationale, elle produit une énergie abondante sans émission de CO2 et presque sans déchets durables. Aujourd'hui, en 2026, la fusion reste au stade expérimental.",
-    "acteurs": "Collaboration scientifique internationale (imaginée)",
-    "image": "",
-    "alt": ""
-  }
+ {
+  "id": "sante",
+  "nom": "Santé",
+  "couleur": "#FF6B8A",
+  "intro": "Ici, des maladies que l'on croyait invincibles ont commencé à reculer."
+ },
+ {
+  "id": "espace",
+  "nom": "Espace",
+  "couleur": "#8EA2FF",
+  "intro": "Levez les yeux : en quarante ans, le ciel est devenu un lieu d'aventures partagées."
+ },
+ {
+  "id": "climat",
+  "nom": "Climat",
+  "couleur": "#4FD19A",
+  "intro": "Rien n'était gagné, et pourtant des femmes et des hommes ont refusé d'abandonner."
+ },
+ {
+  "id": "numerique",
+  "nom": "Numérique",
+  "couleur": "#38D6E8",
+  "intro": "Le meilleur du numérique : des outils qui ouvrent, protègent et font comprendre."
+ },
+ {
+  "id": "societe",
+  "nom": "Société",
+  "couleur": "#FFC857",
+  "intro": "Les plus belles inventions sont parfois des façons nouvelles de vivre ensemble."
+ }
 ]
