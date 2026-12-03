@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test M6 – Mode Pingu</title>
+  <style>
+    body{margin:0;font-family:system-ui,sans-serif;background:#0a0f1f;color:#e8f1ff;display:grid;place-items:center;min-height:100vh}
+    button{font-size:1.1rem;padding:.7rem 1.4rem;border-radius:8px;border:0;background:#4fd1ff;font-weight:700;cursor:pointer}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Faux Hall (page de test M6)</h1>
+    <p>Ici, plus tard, il y aura la scène 3D de M2.</p>
+    <button id="btn-pingu" type="button">Aider Pingu</button>
+    <p id="log" aria-live="polite"></p>
+  </main>
+  <script type="module">
+    import { initPingu } from './src/pingu.js';
+    initPingu();
+    // Simule ce que fera M2 : couper / relancer la boucle 3D
+    const log = document.getElementById('log');
+    window.addEventListener('pingu:start', () => log.textContent = '3D en pause');
+    window.addEventListener('pingu:stop',  () => log.textContent = '3D relancée');
+  </script>
+</body>
+</html>
