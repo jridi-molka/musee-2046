@@ -1,26 +1,56 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Salle — Musée 2046</title>
-  </head>
-  <body>
-    <a class="skip" href="#contenu">Aller au contenu</a>
-
-    <header class="site-header">
-      <a href="/" class="logo">Musée 2046</a>
-      <nav aria-label="Navigation principale">
-        <a href="/frise.html">Frise</a>
-        <a href="/copilote.html">Le Guide</a>
-      </nav>
-    </header>
-
-    <main id="contenu">
-      <h1>Salle</h1>
-      <p>Contenu de la page (M3).</p>
-    </main>
-
-    <script type="module" src="/src/pages.js"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Plan · Musée 2046</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body data-page="salle">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header>
+    <nav class="menu" aria-label="Navigation principale">
+      <a href="/index.html">Retour au Hall</a>
+      <a href="/salle.html">Plan du musée</a>
+      <a href="/frise.html">Frise</a>
+    </nav>
+  </header>
+  <main id="contenu" tabindex="-1">
+    <section class="panneau" aria-labelledby="titre">
+      <div class="tete">
+        <p class="pilule" id="sur-titre">Plan</p>
+        <div class="tete-titre">
+          <h1 id="titre">Plan du musée</h1>
+          <p class="code" id="compte"></p>
+        </div>
+      </div>
+      <p class="statut" id="statut" role="status">Récupération des souvenirs…</p>
+      <div id="vue"></div>
+      <div class="plan" data-contenu>
+        <nav class="carte-sol" aria-label="Plan">
+          <svg class="couloirs" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <path class="route" d="M50 0V100" vector-effect="non-scaling-stroke"/>
+          </svg>
+          <ul id="noeuds"></ul>
+        </nav>
+        <aside class="telemetrie" aria-label="Détails de la salle">
+          <div id="apercu"></div>
+          <h2 id="detail-titre"></h2>
+          <p id="detail-texte"></p>
+          <dl class="stats">
+            <div><dt>Souvenirs</dt><dd id="stat-total">–</dd></div>
+            <div><dt>Du futur</dt><dd id="stat-futur">–</dd></div>
+          </dl>
+          <a class="bouton" id="cta" href="/frise.html">Explorer dans la frise</a>
+        </aside>
+      </div>
+      <noscript><p>JavaScript est nécessaire pour afficher le plan.</p></noscript>
+    </section>
+    <div class="sol" aria-hidden="true"></div>
+  </main>
+  <footer class="pied"><p>Musée 2046 · Nuit de l’Info</p></footer>
+  <script type="module" src="/src/pages.js"></script>
+</body>
 </html>

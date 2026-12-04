@@ -1,26 +1,70 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Fiche — Musée 2046</title>
-  </head>
-  <body>
-    <a class="skip" href="#contenu">Aller au contenu</a>
-
-    <header class="site-header">
-      <a href="/" class="logo">Musée 2046</a>
-      <nav aria-label="Navigation principale">
-        <a href="/frise.html">Frise</a>
-        <a href="/copilote.html">Le Guide</a>
-      </nav>
-    </header>
-
-    <main id="contenu">
-      <h1>Fiche</h1>
-      <p>Contenu de la page (M3).</p>
-    </main>
-
-    <script type="module" src="/src/pages.js"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Fiche · Musée 2046</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body data-page="fiche">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header>
+    <nav class="menu" aria-label="Navigation principale">
+      <a href="/index.html">Retour au Hall</a>
+      <a href="/salle.html">Plan du musée</a>
+      <a href="/frise.html">Frise</a>
+    </nav>
+  </header>
+  <main id="contenu" tabindex="-1">
+    <div class="kiosque">
+      <article class="panneau">
+        <div class="tete">
+          <div data-contenu>
+            <p class="pilule" id="categorie"></p>
+            <p class="code" id="ere"></p>
+          </div>
+          <div class="tete-titre">
+            <h1 id="titre">Fiche</h1>
+            <p class="code" id="annee"></p>
+          </div>
+        </div>
+        <div id="vue"></div>
+        <div class="holo" data-contenu>
+          <nav aria-label="Souvenirs de la salle"><ul class="vignettes" id="vignettes"></ul></nav>
+          <div class="vitrine">
+            <span class="reticule" aria-hidden="true"></span>
+            <span class="balayage" aria-hidden="true"></span>
+            <div id="artefact"></div>
+          </div>
+          <div class="infos">
+            <section><h2>Récit</h2><p id="recit"></p></section>
+            <section><h2>Acteurs</h2><p id="acteurs"></p></section>
+            <section><h2>En bref</h2><p id="bref"></p></section>
+          </div>
+        </div>
+        <p class="statut" id="statut" role="status">Récupération du souvenir…</p>
+        <footer class="actions" data-contenu>
+          <button class="bouton" id="analyse" type="button" aria-pressed="false">Analyse approfondie</button>
+          <nav aria-label="Commandes du kiosque">
+            <a class="rond" id="vers-salle" href="/salle.html" aria-label="Retour à la salle" title="Retour à la salle">⌂</a>
+            <a class="rond" href="/salle.html" aria-label="Plan du musée" title="Plan du musée">⊞</a>
+            <a class="rond" href="/frise.html" aria-label="Frise chronologique" title="Frise chronologique">↕</a>
+          </nav>
+        </footer>
+        <nav class="voisines" aria-label="Souvenirs voisins" data-contenu>
+          <a id="prec" rel="prev" href="/salle.html" hidden></a>
+          <a id="suiv" rel="next" href="/salle.html" hidden></a>
+        </nav>
+        <noscript><p>JavaScript est nécessaire pour afficher ce souvenir.</p></noscript>
+      </article>
+      <aside id="secondaires" aria-label="Autres souvenirs de la salle" data-contenu hidden>
+        <ul class="cartes" id="cartes"></ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="pied"><p>Musée 2046 · Nuit de l’Info</p></footer>
+  <script type="module" src="/src/pages.js"></script>
+</body>
 </html>
