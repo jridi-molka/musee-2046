@@ -22,5 +22,12 @@
     </main>
 
     <script type="module" src="/src/pages.js"></script>
+    <button id="btn-guide" type="button">Demander au Guide</button>
+<script type="module">
+  document.getElementById("btn-guide").addEventListener("click", async () => {
+    const { ouvrirGuide } = await import("/src/guide-widget.js");
+    ouvrirGuide();
+  });
+</script>
   </body>
 </html>
