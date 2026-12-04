@@ -1,0 +1,314 @@
+{
+  "health": [
+    {
+      "year": 2020,
+      "id": "HEALTH-003",
+      "achievement": "Les vaccins à ARN messager face à la COVID-19",
+      "problem_addressed": "Fin 2020, l'épidémie de COVID-19, déclenchée un an plus tôt, avait paralysé le monde et il n'existait aucun vaccin autorisé.",
+      "solution": "Le 31 décembre 2020, l'OMS inscrit le vaccin Comirnaty (Pfizer/BioNTech) sur sa liste d'utilisation d'urgence, le premier vaccin contre la COVID-19 à obtenir cette validation, afin que les pays puissent accélérer leurs propres autorisations.",
+      "impact": "Première validation internationale d'un vaccin COVID-19, ouvrant la voie à des campagnes de vaccination à grande échelle.",
+      "status": "REAL",
+      "reference": [
+        "https://www.who.int/news/item/31-12-2020-who-issues-its-first-emergency-use-validation-for-a-Covid-19-vaccine-and-emphasizes-need-for-equitable-global-access",
+        "https://extranet.who.int/prequal/vaccines/comirnaty",
+        "https://scroll.in/latest/982861/scroll_in",
+        "https://www.who.int/publications/i/item/background-document-on-mrna-vaccine-bnt162b2-(pfizer-biontech)-against-covid-19"
+      ]
+    },
+    {
+      "year": 2023,
+      "id": "HEALTH-001",
+      "achievement": "Deux vaccins contre le paludisme pour les enfants",
+      "problem_addressed": "Le paludisme tue encore des centaines de milliers de personnes chaque année : en 2022, l'OMS estimait environ 249 millions de cas et 608 000 décès dans 85 pays.",
+      "solution": "Le 2 octobre 2023, l'OMS recommande un second vaccin, R21/Matrix-M, développé par l'Université d'Oxford et fabriqué par le Serum Institute of India ; il est préqualifié par l'OMS le 21 décembre 2023.",
+      "impact": "Dans les zones à transmission saisonnière, les essais rapportent une réduction d'environ 75 % des cas symptomatiques sur 12 mois. Le coût (2 à 4 dollars US par dose) est comparable aux autres interventions antipaludiques ; au moins 28 pays africains prévoyaient de l'introduire.",
+      "status": "REAL",
+      "reference": [
+        "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-sage-media-briefing---2-october-2023",
+        "https://www.who.int/news/item/21-12-2023-who-prequalifies-a-second-malaria-vaccine-a-significant-milestone-in-prevention-of-the-disease",
+        "https://www.ox.ac.uk/news/2023-10-02-oxford-r21matrix-m-malaria-vaccine-receives-world-health-organization-recommendation",
+        "https://www.path.org/our-impact/media-center/path-welcomes-who-recommendation-of-a-second-malaria-vaccine-for-young-children/",
+        "https://www.who.int/multi-media/details/who-press-conference-on-global-health-issues---2-october-2023",
+        "https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/malaria"
+      ]
+    },
+    {
+      "year": 2023,
+      "id": "HEALTH-002",
+      "achievement": "CRISPR : la première thérapie génique par édition du génome",
+      "problem_addressed": "La drépanocytose provoque des crises douloureuses et des lésions des organes. Elle touche plus de 100 000 personnes aux États-Unis ; le seul traitement curatif habituel, la greffe de cellules souches, n'est pas possible pour tous.",
+      "solution": "Casgevy (exagamglogène autotemcel), développé par Vertex Pharmaceuticals et CRISPR Therapeutics, est autorisé au Royaume-Uni le 16 novembre 2023, puis approuvé par la FDA le 8 décembre 2023 pour les patients de 12 ans et plus ayant des crises récurrentes.",
+      "impact": "Premier traitement approuvé utilisant l'édition du génome ; décrit comme une cure fonctionnelle pour les patients éligibles.",
+      "status": "REAL",
+      "reference": [
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+        "https://asbmb.org/asbmb-today/science/120823/fda-approves-crispr-cas9-therapy-for-sickle-cell",
+        "https://www.cirm.ca.gov/about-cirm/newsroom/press-releases/statement-from-cirm-on-the-fda-approval-of-gene-therapies-for-sickle-cell-disease",
+        "https://www.foxnews.com/health/remarkable-gene-editing-treatment-sickle-cell-disease-approved-fda"
+      ]
+    },
+    {
+      "year": 2025,
+      "id": "HEALTH-004",
+      "achievement": "Lénacapavir : une injection tous les six mois contre le VIH",
+      "problem_addressed": "En 2024, environ 1,3 million de personnes ont contracté le VIH et environ 630 000 sont mortes de causes liées au VIH. Les prises quotidiennes de comprimés de prévention (PrEP) sont difficiles à suivre pour beaucoup.",
+      "solution": "La FDA approuve l'injection de lénacapavir pour la prévention du VIH en juin 2025 ; le 14 juillet 2025, l'OMS recommande de l'offrir comme option de prévention supplémentaire, avec des tests rapides pour faciliter l'initiation.",
+      "impact": "Une option discrète et longue durée pouvant lever des obstacles : pilules quotidiennes, visites fréquentes, stigmatisation.",
+      "status": "REAL",
+      "reference": [
+        "https://who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention",
+        "https://www.who.int/news/item/19-06-2025-fda-approval-of-injectable-lenacapavir-marks-progress-for-hiv-prevention",
+        "https://who.int/publications/i/item/9789240111608",
+        "https://www.business-standard.com/health/who-approves-injectable-hiv-drug-lenacapavir-for-high-risk-communities-125071500667_1.html"
+      ]
+    },
+    {
+      "year": 2030,
+      "id": "HEALTH-F001",
+      "achievement": "Chaque enfant des zones à risque protégé du paludisme",
+      "problem_addressed": "Le paludisme reste une maladie mortelle pour les jeunes enfants.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : les vaccins sont intégrés aux programmes de vaccination de routine dans tous les pays endémiques, associés à d'autres outils de lutte.",
+      "impact": "Moins de décès d'enfants ; des familles plus sûres ; moins de pression sur les hôpitaux.",
+      "status": "FUTURE_SCENARIO",
+      "reference": [
+        "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-sage-media-briefing---2-october-2023",
+        "https://www.who.int/news/item/21-12-2023-who-prequalifies-a-second-malaria-vaccine-a-significant-milestone-in-prevention-of-the-disease",
+        "https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/malaria"
+      ]
+    },
+    {
+      "year": 2040,
+      "id": "HEALTH-F002",
+      "achievement": "La thérapie génique accessible à tous",
+      "problem_addressed": "Les thérapies géniques actuelles sont très chères et complexes, donc inaccessibles à la plupart des patients.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : des thérapies par édition du génome plus simples à administrer, produites à moindre coût et disponibles dans des hôpitaux de pays à revenu faible ou intermédiaire.",
+      "impact": "Guérir ou réduire fortement des maladies génétiques comme la drépanocytose.",
+      "status": "FUTURE_SCENARIO",
+      "reference": [
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+        "https://asbmb.org/asbmb-today/science/120823/fda-approves-crispr-cas9-therapy-for-sickle-cell",
+        "https://www.cirm.ca.gov/about-cirm/newsroom/press-releases/statement-from-cirm-on-the-fda-approval-of-gene-therapies-for-sickle-cell-disease"
+      ]
+    }
+  ],
+  "technology": [
+    {
+      "year": 2017,
+      "id": "TECH-001",
+      "achievement": "Le Transformer : l'architecture derrière l'IA générative",
+      "problem_addressed": "Les systèmes de traduction et de traitement du langage reposaient sur des réseaux récurrents ou convolutifs, lents à entraîner et peu efficaces pour relier des mots très éloignés dans une phrase.",
+      "solution": "Le Transformer est une architecture fondée uniquement sur des mécanismes d'attention, sans récurrence ni convolution.",
+      "impact": "Il surpasse les modèles précédents sur des tests de traduction anglais-allemand et anglais-français. Cette architecture est devenue la base de la plupart des grands modèles de langage actuels (affirmation largement documentée ; sources complémentaires prévues à l'étape 2).",
+      "status": "REAL",
+      "reference": [
+        "https://arxiv.org/abs/1706.03762",
+        "https://research.google/pubs/attention-is-all-you-need/"
+      ]
+    },
+    {
+      "year": 2020,
+      "id": "TECH-002",
+      "achievement": "AlphaFold : l'IA qui prédit la forme des protéines",
+      "problem_addressed": "Les protéines sont les outils de la vie, mais prédire leur structure 3D à partir de leur séquence d'acides aminés était un défi vieux d'environ 50 ans.",
+      "solution": "AlphaFold2 (Google DeepMind) prédit la structure de pratiquement toutes les quelque 200 millions de protéines connues des chercheurs. Le prix Nobel de chimie 2024 récompense Baker (conception de protéines) et Hassabis et Jumper (prédiction de structure).",
+      "impact": "Plus de deux millions de personnes de 190 pays ont utilisé AlphaFold2 (octobre 2024), par exemple pour comprendre la résistance aux antibiotiques ou imaginer des enzymes capables de décomposer le plastique.",
+      "status": "REAL",
+      "reference": [
+        "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+      ]
+    },
+    {
+      "year": 2035,
+      "id": "TECH-F001",
+      "achievement": "Des médicaments conçus sur mesure par l'IA",
+      "problem_addressed": "Découvrir un médicament prend très longtemps ; beaucoup de maladies manquent de traitements.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : des protéines conçues par ordinateur servent de médicaments, vaccins, capteurs ou enzymes dépolluantes.",
+      "impact": "Réduire les délais de développement et ouvrir de nouveaux traitements.",
+      "status": "FUTURE_SCENARIO",
+      "reference": [
+        "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+      ]
+    }
+  ],
+  "climate": [
+    {
+      "year": 2015,
+      "id": "CLIMATE-001",
+      "achievement": "L'Accord de Paris : tous les pays réunis contre le dérèglement climatique",
+      "problem_addressed": "Le changement climatique d'origine humaine menace les sociétés et les écosystèmes ; les accords précédents, comme le Protocole de Kyoto, ne couvraient pas toutes les nations.",
+      "solution": "Le 12 décembre 2015, les pays parties à la CCNUCC adoptent l'Accord de Paris, premier accord à réunir tous les pays autour d'un objectif commun : maintenir le réchauffement nettement sous 2 °C. Il est ouvert à la signature le 22 avril 2016 et entre en vigueur le 4 novembre 2016.",
+      "impact": "L'accord a lancé des solutions bas-carbone et de nouveaux marchés. En 2023, le premier bilan mondial (global stocktake) a été conclu à la COP28.",
+      "status": "REAL",
+      "reference": [
+        "https://unfccc.int/process-and-meetings/the-Paris-agreement",
+        "https://legal.un.org/avl/ha/pa/pa.html",
+        "https://www.un.org/en/climatechange/paris-agreement",
+        "https://unfccc.int/fr/node/13935"
+      ]
+    },
+    {
+      "year": 2022,
+      "id": "CLIMATE-002",
+      "achievement": "Cadre de Kunming-Montréal : protéger 30 % de la planète d'ici 2030",
+      "problem_addressed": "La perte de biodiversité se poursuit à un rythme alarmant ; les objectifs du plan stratégique 2011-2020 de la Convention sur la diversité biologique n'ont pas été pleinement atteints.",
+      "solution": "Les pays adoptent le Cadre mondial de la biodiversité de Kunming-Montréal : 4 objectifs pour 2050 et 23 cibles pour 2030, dont protéger au moins 30 % des terres, eaux intérieures, zones côtières et océans, et restaurer 30 % des écosystèmes dégradés.",
+      "impact": "C'est la plus grande cible de protection par zones jamais adoptée. Au moment de l'adoption, environ 17 % des terres étaient protégées (les chiffres marins varient selon les sources officielles).",
+      "status": "REAL",
+      "reference": [
+        "https://www.cbd.int/article/cop15-cbd-press-release-final-19dec2022",
+        "https://www.cbd.int/biodiversityplan",
+        "https://www.unep.org/news-and-stories/story/cop15-ends-landmark-biodiversity-agreement"
+      ]
+    },
+    {
+      "year": 2030,
+      "id": "CLIMATE-F001",
+      "achievement": "30 % de la planète protégée et 30 % restaurée",
+      "problem_addressed": "La biodiversité décline et le financement de sa protection est insuffisant.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : les pays atteignent les cibles de protection et de restauration de 30 %, avec des financements à la hauteur.",
+      "impact": "Écosystèmes plus résilients, ressources naturelles mieux préservées.",
+      "status": "FUTURE_SCENARIO",
+      "reference": [
+        "https://www.cbd.int/article/cop15-cbd-press-release-final-19dec2022",
+        "https://www.cbd.int/biodiversityplan",
+        "https://www.unep.org/news-and-stories/story/cop15-ends-landmark-biodiversity-agreement"
+      ]
+    }
+  ],
+  "space": [
+    {
+      "year": 2022,
+      "id": "SPACE-001",
+      "achievement": "James Webb : l'univers infrarouge dévoilé",
+      "problem_addressed": "Les premières galaxies et les atmosphères des exoplanètes sont invisibles dans la lumière visible ; il fallait un télescope infrarouge plus puissant que Hubble.",
+      "solution": "Le 12 juillet 2022, la NASA et ses partenaires publient les premières images en couleur et données spectroscopiques de Webb, dont le « Premier champ profond » de l'amas de galaxies SMACS 0723.",
+      "impact": "Début des opérations scientifiques générales de Webb. L'Europe obtient au minimum 15 % du temps d'observation, comme pour Hubble.",
+      "status": "REAL",
+      "reference": [
+        "https://nasa.gov/news-release/nasa-reveals-webb-telescopes-first-images-of-unseen-universe",
+        "https://www.esa.int/Science_Exploration/Space_Science/Webb/First_images_from_Webb_telescope_reveal_unseen_universe",
+        "https://www.nationalgeographic.com/science/article/first-image-from-nasas-webb-telescope-is-our-deepest-view-of-the-universe"
+      ]
+    },
+    {
+      "year": 2022,
+      "id": "SPACE-002",
+      "achievement": "DART : l'humanité dévie un astéroïde pour la première fois",
+      "problem_addressed": "Un astéroïde dangereux pourrait un jour menacer la Terre ; on n'avait jamais testé en vrai une technique de déviation.",
+      "solution": "Le 26 septembre 2022, la sonde percute volontairement Dimorphos. Le 11 octobre 2022, la NASA confirme que l'orbite de Dimorphos autour de Didymos a été raccourcie d'environ 32 minutes.",
+      "impact": "Le seuil de succès était de 73 secondes ; le résultat l'a dépassé de plus de 25 fois. C'est la première fois que l'humanité modifie l'orbite d'un corps céleste.",
+      "status": "REAL",
+      "reference": [
+        "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space",
+        "https://www.jhuapl.edu/PressRelease/221011-dart-mission-impact-changed-asteroids-motion-in-space",
+        "https://www.nbcnews.com/science/space/nasa-says-successfully-changed-asteroids-path-test-planetary-defense-rcna51738"
+      ]
+    },
+    {
+      "year": 2035,
+      "id": "SPACE-F001",
+      "achievement": "Un bouclier planétaire opérationnel contre les astéroïdes",
+      "problem_addressed": "Un astéroïde dangereux découvert tardivement pourrait ne laisser que peu de temps pour réagir.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : un réseau de détection et un système de déviation testé sur plusieurs types d'astéroïdes.",
+      "impact": "Capacité de réponse à une menace d'impact, même rare.",
+      "status": "FUTURE_SCENARIO",
+      "reference": [
+        "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space",
+        "https://www.jhuapl.edu/PressRelease/221011-dart-mission-impact-changed-asteroids-motion-in-space",
+        "https://www.nbcnews.com/science/space/nasa-says-successfully-changed-asteroids-path-test-planetary-defense-rcna51738"
+      ]
+    }
+  ],
+  "society": [
+    {
+      "year": 2006,
+      "id": "SOCIETY-001",
+      "achievement": "La Convention relative aux droits des personnes handicapées",
+      "problem_addressed": "Les personnes handicapées subissaient des violations de leurs droits ; on pouvait soutenir qu'elles étaient déjà couvertes par les traités existants, mais la réalité était très différente.",
+      "solution": "Le 13 décembre 2006, l'Assemblée générale de l'ONU adopte par consensus la Convention (résolution A/RES/61/106). Ouverte à la signature le 30 mars 2007, elle entre en vigueur le 3 mai 2008, après la 20e ratification.",
+      "impact": "Premier traité complet de droits humains du XXIe siècle, et premier ouvert à la signature d'organisations régionales d'intégration. Début mai 2008, 127 pays l'avaient signé et 25 ratifié.",
+      "status": "REAL",
+      "reference": [
+        "https://social.desa.un.org/issues/disability/convention-on-the-rights-of-persons-with-disabilities-crpd",
+        "https://news.un.org/en/story/2008/05/258222",
+        "https://legal.un.org/avl/pdf/ha/crpd/crpd_ph_e.pdf"
+      ]
+    },
+    {
+      "year": 2040,
+      "id": "SOCIETY-F001",
+      "achievement": "Une société accessible par conception",
+      "problem_addressed": "Beaucoup d'espaces, de services et d'outils numériques restent difficiles d'accès pour les personnes handicapées.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : l'accessibilité devient la norme dès la conception des bâtiments, services publics et technologies.",
+      "impact": "Plus d'autonomie, plus de participation à l'emploi, l'éducation et la vie publique.",
+      "status": "FUTURE_SCENARIO",
+      "reference": [
+        "https://social.desa.un.org/issues/disability/convention-on-the-rights-of-persons-with-disabilities-crpd",
+        "https://news.un.org/en/story/2008/05/258222",
+        "https://legal.un.org/avl/pdf/ha/crpd/crpd_ph_e.pdf"
+      ]
+    }
+  ],
+  "transport": [
+    {
+      "year": 2024,
+      "id": "TRANSPORT-001",
+      "achievement": "La voiture électrique devient un phénomène mondial",
+      "problem_addressed": "Le transport routier dépend du pétrole et contribue aux émissions et à la pollution de l'air.",
+      "solution": "Progrès des batteries, politiques publiques et offre de modèles : plus de 17 millions de voitures électriques vendues en 2024 (plus de 20 % du marché mondial pour la première fois) et environ 21 millions en 2025 (un quart des ventes).",
+      "impact": "Fin 2024, le parc atteignait presque 58 millions de voitures électriques (environ 4 % du parc), ce qui évitait plus d'un million de barils de pétrole par jour.",
+      "status": "REAL",
+      "reference": [
+        "https://www.iea.org/reports/global-ev-outlook-2025/executive-summary",
+        "https://www.iea.org/reports/global-energy-review-2026/technology-electric-vehicles",
+        "https://www.iea.org/news/more-than-one-in-four-cars-sold-worldwide-this-year-is-set-to-be-electric-as-ev-sales-continue-to-grow",
+        "https://www.iea.org/reports/global-ev-outlook-2025/trends-in-the-electric-car-industry"
+      ]
+    },
+    {
+      "year": 2035,
+      "id": "TRANSPORT-F001",
+      "achievement": "La mobilité électrique pour toutes et tous",
+      "problem_addressed": "Les voitures électriques se vendent surtout dans quelques grands marchés, et restent chères dans de nombreux pays.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : des véhicules électriques abordables, un réseau de recharge étendu et des transports publics électrifiés partout.",
+      "impact": "Moins de pollution urbaine, moins de pétrole consommé.",
+      "status": "FUTURE_SCENARIO",
+      "reference": [
+        "https://www.iea.org/reports/global-ev-outlook-2025/executive-summary",
+        "https://www.iea.org/reports/global-energy-review-2026/technology-electric-vehicles",
+        "https://www.iea.org/news/more-than-one-in-four-cars-sold-worldwide-this-year-is-set-to-be-electric-as-ev-sales-continue-to-grow",
+        "https://www.iea.org/reports/global-ev-outlook-2025/trends-in-the-electric-car-industry"
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "year": 2019,
+      "id": "CULTURE-001",
+      "achievement": "La Décennie internationale des langues autochtones",
+      "problem_addressed": "De nombreuses langues autochtones disparaissent, entraînant la perte de savoirs, de cultures et d'identités.",
+      "solution": "En décembre 2019, l'Assemblée générale de l'ONU (résolution A/RES/74/135) proclame la période 2022-2032 Décennie internationale des langues autochtones, avec l'UNESCO comme agence chef de file. Le lancement officiel a lieu à l'UNESCO, à Paris, le 13 décembre 2022.",
+      "impact": "Création d'une communauté mondiale et d'un cadre d'action pour les langues autochtones.",
+      "status": "REAL",
+      "reference": [
+        "https://www.unesco.org/en/decades/indigenous-languages",
+        "https://unesdoc.unesco.org/ark:/48223/pf0000379853",
+        "https://unpfii.desa.un.org/recommendations/un-general-assembly-unesco-desa"
+      ]
+    },
+    {
+      "year": 2032,
+      "id": "CULTURE-F001",
+      "achievement": "Une archive vivante pour chaque langue en danger",
+      "problem_addressed": "Des langues disparaissent avant d'avoir été documentées et transmises aux jeunes.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : des archives numériques créées avec les communautés, des outils d'apprentissage dans leur langue et des contenus éducatifs locaux.",
+      "impact": "Transmission préservée et fierté culturelle renforcée.",
+      "status": "FUTURE_SCENARIO",
+      "reference": [
+        "https://www.unesco.org/en/decades/indigenous-languages",
+        "https://unesdoc.unesco.org/ark:/48223/pf0000379853",
+        "https://unpfii.desa.un.org/recommendations/un-general-assembly-unesco-desa"
+      ]
+    }
+  ]
+}

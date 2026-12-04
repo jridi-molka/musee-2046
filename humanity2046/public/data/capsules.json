@@ -1,0 +1,51 @@
+[
+  {
+    "id": "health",
+    "n": "01",
+    "name": "Santé et médecine",
+    "tagline": "Humanity & Health",
+    "question": "Comment l'humanité a-t-elle amélioré sa capacité à prévenir, détecter et soigner les maladies ?"
+  },
+  {
+    "id": "technology",
+    "n": "02",
+    "name": "Technologie et révolution numérique",
+    "tagline": "Digital Revolution",
+    "question": "Comment les innovations technologiques ont-elles transformé la façon de vivre, travailler, communiquer et apprendre ?"
+  },
+  {
+    "id": "climate",
+    "n": "03",
+    "name": "Climat et environnement",
+    "tagline": "Save Our Planet",
+    "question": "Quels problèmes environnementaux l'humanité a-t-elle affrontés, quelles solutions ont émergé et que reste-t-il à résoudre ?"
+  },
+  {
+    "id": "space",
+    "n": "04",
+    "name": "Espace et découverte scientifique",
+    "tagline": "Beyond Earth",
+    "question": "Comment l'humanité a-t-elle élargi sa compréhension de l'univers et sa capacité à explorer l'espace ?"
+  },
+  {
+    "id": "society",
+    "n": "05",
+    "name": "Société et développement humain",
+    "tagline": "A Better Humanity",
+    "question": "Qu'a accompli l'humanité pour rendre la société plus inclusive, équitable et accessible ?"
+  },
+  {
+    "id": "transport",
+    "n": "06",
+    "name": "Transports et villes intelligentes",
+    "tagline": "Moving Forward",
+    "question": "Comment l'humanité a-t-elle transformé les transports et la vie urbaine pour les rendre plus efficaces et durables ?"
+  },
+  {
+    "id": "culture",
+    "n": "07",
+    "name": "Culture, éducation et savoirs",
+    "tagline": "Knowledge Without Limits",
+    "question": "Comment l'humanité a-t-elle rendu le savoir, l'éducation et la culture plus accessibles aux générations futures ?"
+  }
+]

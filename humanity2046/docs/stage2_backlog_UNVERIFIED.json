@@ -1,0 +1,64 @@
+{
+  "warning": "Pistes issues des connaissances générales, NON VÉRIFIÉES, sans URL. Ne pas publier comme faits avant vérification.",
+  "candidates": {
+    "health": [
+      "Vaccin HPV (autorisation 2006)",
+      "Antiviraux à action directe contre l'hépatite C (2013-2014)",
+      "Vaccin Ebola (autorisation 2019)",
+      "Xénotransplantation (2022-2024)",
+      "Prix Nobel 2023 ARNm",
+      "Mise en place de l'IA pour le diagnostic"
+    ],
+    "technology": [
+      "Lancement de l'iPhone (2007)",
+      "Réseaux de neurones profonds / ImageNet (2012)",
+      "AlphaGo (2016)",
+      "RGPD (2018)",
+      "Avantage quantique (2019)",
+      "ChatGPT (novembre 2022)",
+      "Processeur quantique Willow (2024)"
+    ],
+    "climate": [
+      "Amendement de Kigali (2016)",
+      "Chute du coût du solaire",
+      "Traité en haute mer BBNJ (2023)",
+      "Captage direct du CO2 (2021)",
+      "COP28 (2023)",
+      "Rapports du GIEC AR6",
+      "Négociations sur le traité plastique"
+    ],
+    "space": [
+      "Télescope Kepler (2009)",
+      "Curiosity (2012)",
+      "Rosetta/Philae (2014)",
+      "Atterrissage de Falcon 9 (2015)",
+      "Ondes gravitationnelles LIGO (2015)",
+      "Image du trou noir EHT (2019)",
+      "Artemis I (2022)",
+      "Chandrayaan-3 (2023)"
+    ],
+    "society": [
+      "M-Pesa (2007)",
+      "Objectifs de développement durable (2015)",
+      "Baisse de l'extrême pauvreté (Banque mondiale)",
+      "Eau potable gérée en sécurité (OMS/UNICEF)",
+      "Avancées de l'égalité des genres"
+    ],
+    "transport": [
+      "Nissan Leaf (2010)",
+      "LGV Pékin-Tianjin (2008)",
+      "Waymo en service commercial (2020)",
+      "Tunnel de base du Saint-Gothard (2016)",
+      "Zones à faibles émissions",
+      "Bus électriques de Shenzhen (2017)"
+    ],
+    "culture": [
+      "MOOC (2012)",
+      "Google Arts & Culture (2011)",
+      "Numérisation de Notre-Dame (2019)",
+      "Recommandation UNESCO sur les REL (2019)",
+      "Europeana (2008)",
+      "Wikipédia et savoirs ouverts"
+    ]
+  }
+}

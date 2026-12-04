@@ -1,0 +1,1262 @@
+{
+  "project": "HUMANITY 2046 - THE MUSEUM OF HUMANITY'S ACHIEVEMENTS",
+  "stage": 1,
+  "generated": "2026-12-03",
+  "language": "fr",
+  "count": 21,
+  "achievements": [
+    {
+      "id": "HEALTH-003",
+      "capsule": "health",
+      "title": "Les vaccins à ARN messager face à la COVID-19",
+      "year": 2020,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Innovation",
+      "problem": "Fin 2020, l'épidémie de COVID-19, déclenchée un an plus tôt, avait paralysé le monde et il n'existait aucun vaccin autorisé.",
+      "historical_context": "Les autorités ont accéléré les procédures d'urgence : le Royaume-Uni a autorisé le vaccin Pfizer-BioNTech le 2 décembre 2020 et la FDA l'a autorisé en urgence le 11 décembre 2020.",
+      "solution": "Le 31 décembre 2020, l'OMS inscrit le vaccin Comirnaty (Pfizer/BioNTech) sur sa liste d'utilisation d'urgence, le premier vaccin contre la COVID-19 à obtenir cette validation, afin que les pays puissent accélérer leurs propres autorisations.",
+      "how_it_works": "Le vaccin livre aux cellules une « notice » (ARN messager) pour fabriquer une protéine inoffensive du virus, la protéine Spike ; le système immunitaire apprend ainsi à reconnaître le vrai virus.",
+      "people_and_organizations": [
+        "BioNTech",
+        "Pfizer",
+        "OMS (SAGE)",
+        "FDA",
+        "MHRA (Royaume-Uni)"
+      ],
+      "impact": "Première validation internationale d'un vaccin COVID-19, ouvrant la voie à des campagnes de vaccination à grande échelle.",
+      "before_after": "Avant : aucune protection spécifique. Après : un vaccin validé en moins d'un an après le début de l'épidémie.",
+      "remaining_challenges": "Il s'agit d'une autorisation d'urgence, pas d'une approbation définitive. L'OMS insistait déjà sur le besoin d'un accès équitable dans le monde ; l'inégalité d'accès est restée un enjeu majeur.",
+      "museum_description": "Comment passer de l'idée à la seringue en moins d'un an ? Découvrez la plateforme ARNm.",
+      "exhibition_experience": "Parcours « course contre la montre » : le visiteur franchit les étapes réglementaires d'une chronologie interactive de 2020.",
+      "sources": [
+        "S011",
+        "S012",
+        "S035",
+        "S036"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Source primaire OMS ; dates britannique et américaine issues de la presse, à confirmer auprès des agences (étape 2).",
+      "keywords": [
+        "ARNm",
+        "COVID-19",
+        "Comirnaty",
+        "Pfizer",
+        "BioNTech",
+        "vaccin",
+        "OMS"
+      ],
+      "importance": 5,
+      "suggested_visual": "Frise 2020 avec étapes réglementaires",
+      "milestones": [
+        {
+          "year": 2020,
+          "stage": "Autorisation d'urgence",
+          "label": "2 déc. : Royaume-Uni"
+        },
+        {
+          "year": 2020,
+          "stage": "Autorisation d'urgence",
+          "label": "11 déc. : FDA"
+        },
+        {
+          "year": 2020,
+          "stage": "Validation internationale",
+          "label": "31 déc. : OMS (EUL)"
+        }
+      ],
+      "source_urls": [
+        "https://www.who.int/news/item/31-12-2020-who-issues-its-first-emergency-use-validation-for-a-Covid-19-vaccine-and-emphasizes-need-for-equitable-global-access",
+        "https://extranet.who.int/prequal/vaccines/comirnaty",
+        "https://scroll.in/latest/982861/scroll_in",
+        "https://www.who.int/publications/i/item/background-document-on-mrna-vaccine-bnt162b2-(pfizer-biontech)-against-covid-19"
+      ]
+    },
+    {
+      "id": "HEALTH-001",
+      "capsule": "health",
+      "title": "Deux vaccins contre le paludisme pour les enfants",
+      "year": 2023,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Innovation",
+      "problem": "Le paludisme tue encore des centaines de milliers de personnes chaque année : en 2022, l'OMS estimait environ 249 millions de cas et 608 000 décès dans 85 pays.",
+      "historical_context": "Un premier vaccin (RTS,S) avait été recommandé par l'OMS en 2021, mais la demande dépassait largement l'offre disponible.",
+      "solution": "Le 2 octobre 2023, l'OMS recommande un second vaccin, R21/Matrix-M, développé par l'Université d'Oxford et fabriqué par le Serum Institute of India ; il est préqualifié par l'OMS le 21 décembre 2023.",
+      "how_it_works": "Le vaccin présente au système immunitaire de l'enfant une protéine du parasite Plasmodium falciparum, renforcée par un adjuvant (Matrix-M), afin qu'il reconnaisse et bloque le parasite avant qu'il n'infecte le foie.",
+      "people_and_organizations": [
+        "University of Oxford (Jenner Institute)",
+        "Serum Institute of India",
+        "Novavax (adjuvant Matrix-M)",
+        "OMS (SAGE et MPAG)",
+        "PATH",
+        "Gavi"
+      ],
+      "impact": "Dans les zones à transmission saisonnière, les essais rapportent une réduction d'environ 75 % des cas symptomatiques sur 12 mois. Le coût (2 à 4 dollars US par dose) est comparable aux autres interventions antipaludiques ; au moins 28 pays africains prévoyaient de l'introduire.",
+      "before_after": "Avant : un seul vaccin, en quantités insuffisantes. Après : deux vaccins recommandés et préqualifiés, avec un approvisionnement censé couvrir tous les enfants des zones à risque.",
+      "remaining_challenges": "Le vaccin complète mais ne remplace pas moustiquaires, diagnostic et traitement. Il reste à financer et à livrer les doses dans les zones difficiles d'accès.",
+      "museum_description": "Pendant des décennies, personne n'avait réussi à vacciner contre un parasite. En 2023, deux vaccins protègent enfin les enfants.",
+      "exhibition_experience": "Carte interactive de l'Afrique : le visiteur fait glisser un curseur de 2015 à 2025 pour voir le déploiement et compter les enfants protégés.",
+      "sources": [
+        "S001",
+        "S002",
+        "S003",
+        "S004",
+        "S042",
+        "S043"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Dates et chiffres issus de l'OMS et du développeur ; croisement entre sources indépendantes.",
+      "keywords": [
+        "paludisme",
+        "malaria",
+        "vaccin",
+        "R21",
+        "RTS,S",
+        "OMS",
+        "Afrique",
+        "enfants"
+      ],
+      "importance": 5,
+      "suggested_visual": "Carte de l'Afrique animée + frise 2015-2025",
+      "milestones": [
+        {
+          "year": 2015,
+          "stage": "Essais cliniques",
+          "label": "Début des essais cliniques de R21"
+        },
+        {
+          "year": 2021,
+          "stage": "Recommandation",
+          "label": "L'OMS recommande RTS,S"
+        },
+        {
+          "year": 2023,
+          "stage": "Recommandation",
+          "label": "2 oct. : l'OMS recommande R21/Matrix-M"
+        },
+        {
+          "year": 2023,
+          "stage": "Préqualification",
+          "label": "21 déc. : R21 préqualifié par l'OMS"
+        }
+      ],
+      "source_urls": [
+        "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-sage-media-briefing---2-october-2023",
+        "https://www.who.int/news/item/21-12-2023-who-prequalifies-a-second-malaria-vaccine-a-significant-milestone-in-prevention-of-the-disease",
+        "https://www.ox.ac.uk/news/2023-10-02-oxford-r21matrix-m-malaria-vaccine-receives-world-health-organization-recommendation",
+        "https://www.path.org/our-impact/media-center/path-welcomes-who-recommendation-of-a-second-malaria-vaccine-for-young-children/",
+        "https://www.who.int/multi-media/details/who-press-conference-on-global-health-issues---2-october-2023",
+        "https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/malaria"
+      ]
+    },
+    {
+      "id": "HEALTH-002",
+      "capsule": "health",
+      "title": "CRISPR : la première thérapie génique par édition du génome",
+      "year": 2023,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Innovation",
+      "problem": "La drépanocytose provoque des crises douloureuses et des lésions des organes. Elle touche plus de 100 000 personnes aux États-Unis ; le seul traitement curatif habituel, la greffe de cellules souches, n'est pas possible pour tous.",
+      "historical_context": "La technique d'édition du génome CRISPR-Cas9 a valu le prix Nobel à ses inventrices en 2020. Un premier patient drépanocytaire a reçu la thérapie dans un essai clinique en 2019.",
+      "solution": "Casgevy (exagamglogène autotemcel), développé par Vertex Pharmaceuticals et CRISPR Therapeutics, est autorisé au Royaume-Uni le 16 novembre 2023, puis approuvé par la FDA le 8 décembre 2023 pour les patients de 12 ans et plus ayant des crises récurrentes.",
+      "how_it_works": "Les cellules souches du sang du patient sont prélevées, modifiées en laboratoire avec CRISPR-Cas9 pour produire beaucoup d'hémoglobine fœtale, qui empêche les globules rouges de se déformer, puis réinjectées au patient.",
+      "people_and_organizations": [
+        "Vertex Pharmaceuticals",
+        "CRISPR Therapeutics",
+        "FDA",
+        "Victoria Gray (premier patient en essai, 2019)",
+        "CIRM / NHLBI (Cure Sickle Cell Initiative)"
+      ],
+      "impact": "Premier traitement approuvé utilisant l'édition du génome ; décrit comme une cure fonctionnelle pour les patients éligibles.",
+      "before_after": "Avant : prise en charge de la douleur et transfusions. Après : une option à usage unique pouvant réduire ou supprimer les crises.",
+      "remaining_challenges": "Le coût est très élevé : des économistes estimaient que ce type de thérapie pourrait coûter plus de 30 millions de dollars par an à l'assurance publique d'un seul État américain. L'accès dans les pays à ressources limitées reste à documenter (étape 2).",
+      "museum_description": "Corriger la maladie à sa source : en 2023, des ciseaux moléculaires deviennent un médicament.",
+      "exhibition_experience": "Atelier tactile : le visiteur « coupe » un brin d'ADN géant avec des ciseaux virtuels et voit les globules rouges retrouver leur forme.",
+      "sources": [
+        "S005",
+        "S006",
+        "S007",
+        "S034"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Approbation FDA confirmée par la source primaire ; date britannique et Nobel à croiser avec la MHRA et le Comité Nobel (étape 2).",
+      "keywords": [
+        "CRISPR",
+        "Casgevy",
+        "drépanocytose",
+        "thérapie génique",
+        "FDA",
+        "génome"
+      ],
+      "importance": 5,
+      "suggested_visual": "Animation 3D d'une hélice d'ADN et de globules rouges",
+      "milestones": [
+        {
+          "year": 2019,
+          "stage": "Essai clinique",
+          "label": "Premier patient drépanocytaire traité en essai"
+        },
+        {
+          "year": 2020,
+          "stage": "Reconnaissance scientifique",
+          "label": "Prix Nobel de chimie pour CRISPR"
+        },
+        {
+          "year": 2023,
+          "stage": "Approbation",
+          "label": "16 nov. : Royaume-Uni ; 8 déc. : FDA"
+        }
+      ],
+      "source_urls": [
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+        "https://asbmb.org/asbmb-today/science/120823/fda-approves-crispr-cas9-therapy-for-sickle-cell",
+        "https://www.cirm.ca.gov/about-cirm/newsroom/press-releases/statement-from-cirm-on-the-fda-approval-of-gene-therapies-for-sickle-cell-disease",
+        "https://www.foxnews.com/health/remarkable-gene-editing-treatment-sickle-cell-disease-approved-fda"
+      ]
+    },
+    {
+      "id": "HEALTH-004",
+      "capsule": "health",
+      "title": "Lénacapavir : une injection tous les six mois contre le VIH",
+      "year": 2025,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Innovation",
+      "problem": "En 2024, environ 1,3 million de personnes ont contracté le VIH et environ 630 000 sont mortes de causes liées au VIH. Les prises quotidiennes de comprimés de prévention (PrEP) sont difficiles à suivre pour beaucoup.",
+      "historical_context": "Les essais PURPOSE 1 et 2 (2024) ont montré la sécurité et l'efficacité du lénacapavir sur des populations variées. Le médicament avait été initialement approuvé en 2022 pour traiter le VIH.",
+      "solution": "La FDA approuve l'injection de lénacapavir pour la prévention du VIH en juin 2025 ; le 14 juillet 2025, l'OMS recommande de l'offrir comme option de prévention supplémentaire, avec des tests rapides pour faciliter l'initiation.",
+      "how_it_works": "Le lénacapavir est un inhibiteur de la capside du virus : il perturbe plusieurs étapes de la réplication. Une injection deux fois par an maintient la protection.",
+      "people_and_organizations": [
+        "Gilead Sciences",
+        "OMS",
+        "FDA",
+        "Medicines 4 All (mécanisme d'accès avec l'EMA)",
+        "Conférence IAS 2025 (Kigali)"
+      ],
+      "impact": "Une option discrète et longue durée pouvant lever des obstacles : pilules quotidiennes, visites fréquentes, stigmatisation.",
+      "before_after": "Avant : prévention par comprimé quotidien, anneau vaginal ou injection tous les deux mois (CAB-LA). Après : une injection tous les six mois.",
+      "remaining_challenges": "Au moment de la recommandation, l'accès hors essais cliniques restait limité ; le prix catalogue aux États-Unis était d'environ 28 000 dollars par an ; le financement mondial de la santé diminue.",
+      "museum_description": "Deux injections par an pour se protéger du VIH : une avancée qui doit maintenant atteindre ceux qui en ont le plus besoin.",
+      "exhibition_experience": "Calendrier géant : le visiteur compare une année de prévention avec des pilules (365 jours) et avec deux injections.",
+      "sources": [
+        "S008",
+        "S009",
+        "S010",
+        "S033"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Source primaire OMS ; prix issu de la presse (à confirmer).",
+      "keywords": [
+        "VIH",
+        "lénacapavir",
+        "PrEP",
+        "prévention",
+        "OMS",
+        "injection"
+      ],
+      "importance": 4,
+      "suggested_visual": "Calendrier comparatif pilules vs injections",
+      "milestones": [
+        {
+          "year": 2024,
+          "stage": "Essais cliniques",
+          "label": "Résultats PURPOSE 1 et 2"
+        },
+        {
+          "year": 2025,
+          "stage": "Approbation",
+          "label": "juin : FDA"
+        },
+        {
+          "year": 2025,
+          "stage": "Recommandation",
+          "label": "14 juil. : lignes directrices de l'OMS"
+        }
+      ],
+      "source_urls": [
+        "https://who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention",
+        "https://www.who.int/news/item/19-06-2025-fda-approval-of-injectable-lenacapavir-marks-progress-for-hiv-prevention",
+        "https://who.int/publications/i/item/9789240111608",
+        "https://www.business-standard.com/health/who-approves-injectable-hiv-drug-lenacapavir-for-high-risk-communities-125071500667_1.html"
+      ]
+    },
+    {
+      "id": "HEALTH-F001",
+      "capsule": "health",
+      "title": "Chaque enfant des zones à risque protégé du paludisme",
+      "year": 2030,
+      "period": "2026-2046",
+      "status": "FUTURE_SCENARIO",
+      "type": "Experiment",
+      "problem": "Le paludisme reste une maladie mortelle pour les jeunes enfants.",
+      "historical_context": "Deux vaccins sont recommandés depuis 2021 et 2023 ; au moins 28 pays africains prévoyaient de les introduire.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : les vaccins sont intégrés aux programmes de vaccination de routine dans tous les pays endémiques, associés à d'autres outils de lutte.",
+      "how_it_works": "Production à grande échelle, livraison par les systèmes de santé existants et surveillance des cas pour adapter les campagnes.",
+      "people_and_organizations": [
+        "OMS",
+        "Gavi",
+        "UNICEF",
+        "Ministères de la santé",
+        "Serum Institute of India"
+      ],
+      "impact": "Moins de décès d'enfants ; des familles plus sûres ; moins de pression sur les hôpitaux.",
+      "before_after": "Aujourd'hui : introduction en cours. Scénario : couverture généralisée.",
+      "remaining_challenges": "Financement, chaîne du froid, hésitation vaccinale, résistance du parasite et des moustiques.",
+      "museum_description": "Imaginez des villages où le paludisme n'est plus qu'un souvenir.",
+      "exhibition_experience": "Carte du futur : le visiteur choisit des mesures (vaccin, moustiquaires, diagnostic) et observe l'évolution simulée des cas.",
+      "sources": [
+        "S001",
+        "S002",
+        "S043"
+      ],
+      "confidence_level": "MEDIUM",
+      "confidence_justification": "Fondé sur des vaccins réels ; l'échéance 2030 est une hypothèse, pas une prévision officielle.",
+      "keywords": [
+        "paludisme",
+        "scénario",
+        "vaccination",
+        "Afrique"
+      ],
+      "importance": 4,
+      "suggested_visual": "Carte animée du futur",
+      "horizon": "Court terme (2026-2030)",
+      "scientific_foundation": "Vaccins R21/Matrix-M et RTS,S recommandés par l'OMS ; efficacité observée dans les essais.",
+      "development_roadmap": [
+        "Étendre la production",
+        "Financer l'introduction nationale",
+        "Surveiller l'efficacité sur le terrain"
+      ],
+      "risks_and_limitations": "Baisse du financement mondial de la santé, conflits, résistance aux médicaments.",
+      "awareness_message": "Soutenir la santé mondiale est aussi un investissement pour tous.",
+      "year_type": "estimated_target",
+      "disclaimer": "SCÉNARIO FUTUR POSSIBLE : ce n'est pas un événement réel. Hypothèse fondée sur des recherches existantes.",
+      "source_urls": [
+        "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-sage-media-briefing---2-october-2023",
+        "https://www.who.int/news/item/21-12-2023-who-prequalifies-a-second-malaria-vaccine-a-significant-milestone-in-prevention-of-the-disease",
+        "https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/malaria"
+      ]
+    },
+    {
+      "id": "HEALTH-F002",
+      "capsule": "health",
+      "title": "La thérapie génique accessible à tous",
+      "year": 2040,
+      "period": "2026-2046",
+      "status": "FUTURE_SCENARIO",
+      "type": "Experiment",
+      "problem": "Les thérapies géniques actuelles sont très chères et complexes, donc inaccessibles à la plupart des patients.",
+      "historical_context": "Casgevy est approuvé en 2023 ; des essais soutenus par des fonds publics testent d'autres approches.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : des thérapies par édition du génome plus simples à administrer, produites à moindre coût et disponibles dans des hôpitaux de pays à revenu faible ou intermédiaire.",
+      "how_it_works": "Procédés de fabrication simplifiés et nouvelles méthodes d'administration, avec des accords sur les prix.",
+      "people_and_organizations": [
+        "Laboratoires publics",
+        "Industrie pharmaceutique",
+        "OMS",
+        "Agences de financement de la recherche"
+      ],
+      "impact": "Guérir ou réduire fortement des maladies génétiques comme la drépanocytose.",
+      "before_after": "Aujourd'hui : traitement unique mais très coûteux. Scénario : accès élargi.",
+      "remaining_challenges": "Coût, sécurité à long terme, infrastructures, éthique de l'édition du génome.",
+      "museum_description": "Et si guérir une maladie génétique devenait aussi courant qu'une greffe aujourd'hui ?",
+      "exhibition_experience": "Dilemme interactif : le visiteur arbitre entre prix, sécurité et accès pour décider de la mise sur le marché.",
+      "sources": [
+        "S005",
+        "S006",
+        "S007"
+      ],
+      "confidence_level": "MEDIUM",
+      "confidence_justification": "Fondé sur une technologie réelle ; l'échéance 2040 est une hypothèse.",
+      "keywords": [
+        "thérapie génique",
+        "CRISPR",
+        "accès",
+        "éthique"
+      ],
+      "importance": 4,
+      "suggested_visual": "Balance interactive prix/sécurité/accès",
+      "horizon": "Long terme (2039-2046)",
+      "scientific_foundation": "Approbation de Casgevy (CRISPR-Cas9) ; essais cliniques d'autres thérapies cofinancés par la CIRM et le NHLBI.",
+      "development_roadmap": [
+        "Simplifier la production",
+        "Études de sécurité à long terme",
+        "Négocier des prix adaptés aux pays pauvres"
+      ],
+      "risks_and_limitations": "Coût, inégalités d'accès, risques à long terme, cadre éthique.",
+      "awareness_message": "L'innovation médicale n'a de valeur que si elle atteint ceux qui en ont besoin.",
+      "year_type": "estimated_target",
+      "disclaimer": "SCÉNARIO FUTUR POSSIBLE : ce n'est pas un événement réel. Hypothèse fondée sur des recherches existantes.",
+      "source_urls": [
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+        "https://asbmb.org/asbmb-today/science/120823/fda-approves-crispr-cas9-therapy-for-sickle-cell",
+        "https://www.cirm.ca.gov/about-cirm/newsroom/press-releases/statement-from-cirm-on-the-fda-approval-of-gene-therapies-for-sickle-cell-disease"
+      ]
+    },
+    {
+      "id": "TECH-001",
+      "capsule": "technology",
+      "title": "Le Transformer : l'architecture derrière l'IA générative",
+      "year": 2017,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Invention",
+      "problem": "Les systèmes de traduction et de traitement du langage reposaient sur des réseaux récurrents ou convolutifs, lents à entraîner et peu efficaces pour relier des mots très éloignés dans une phrase.",
+      "historical_context": "En juin 2017, huit chercheurs de Google publient l'article « Attention Is All You Need », présenté à la conférence NIPS 2017.",
+      "solution": "Le Transformer est une architecture fondée uniquement sur des mécanismes d'attention, sans récurrence ni convolution.",
+      "how_it_works": "Pour chaque mot, le réseau mesure son lien avec tous les autres mots de la phrase (auto-attention) et les pondère : dans « la banque de la rivière », il relie « banque » à « rivière ».",
+      "people_and_organizations": [
+        "Ashish Vaswani",
+        "Noam Shazeer",
+        "Niki Parmar",
+        "Jakob Uszkoreit",
+        "Llion Jones",
+        "Aidan N. Gomez",
+        "Lukasz Kaiser",
+        "Illia Polosukhin",
+        "Google Brain / Google Research"
+      ],
+      "impact": "Il surpasse les modèles précédents sur des tests de traduction anglais-allemand et anglais-français. Cette architecture est devenue la base de la plupart des grands modèles de langage actuels (affirmation largement documentée ; sources complémentaires prévues à l'étape 2).",
+      "before_after": "Avant : traitement mot après mot, en séquence. Après : traitement de toute la phrase en même temps, avec une attention ciblée.",
+      "remaining_challenges": "Questions ouvertes (fiabilité des réponses, biais, coût énergétique, usage responsable) ; sources à ajouter à l'étape 2.",
+      "museum_description": "Huit pages qui ont changé la façon dont les machines comprennent le langage.",
+      "exhibition_experience": "Phrase interactive : le visiteur touche un mot et voit des fils lumineux montrer à quels autres mots le réseau prête attention.",
+      "sources": [
+        "S013",
+        "S014"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Article original consulté ; le rôle ultérieur dans l'IA générative est à documenter plus précisément.",
+      "keywords": [
+        "Transformer",
+        "attention",
+        "IA générative",
+        "LLM",
+        "Google",
+        "NLP"
+      ],
+      "importance": 5,
+      "suggested_visual": "Visualisation des liens d'attention entre les mots",
+      "milestones": [
+        {
+          "year": 2017,
+          "stage": "Publication scientifique",
+          "label": "12 juin : article déposé sur arXiv"
+        }
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/1706.03762",
+        "https://research.google/pubs/attention-is-all-you-need/"
+      ]
+    },
+    {
+      "id": "TECH-002",
+      "capsule": "technology",
+      "title": "AlphaFold : l'IA qui prédit la forme des protéines",
+      "year": 2020,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Scientific Discovery",
+      "problem": "Les protéines sont les outils de la vie, mais prédire leur structure 3D à partir de leur séquence d'acides aminés était un défi vieux d'environ 50 ans.",
+      "historical_context": "En 2003, David Baker avait réussi à concevoir une protéine entièrement nouvelle. En 2020, Demis Hassabis et John Jumper présentent AlphaFold2.",
+      "solution": "AlphaFold2 (Google DeepMind) prédit la structure de pratiquement toutes les quelque 200 millions de protéines connues des chercheurs. Le prix Nobel de chimie 2024 récompense Baker (conception de protéines) et Hassabis et Jumper (prédiction de structure).",
+      "how_it_works": "Un modèle d'IA apprend, à partir de structures connues, comment une chaîne d'acides aminés se replie en trois dimensions.",
+      "people_and_organizations": [
+        "Demis Hassabis",
+        "John Jumper",
+        "Google DeepMind",
+        "David Baker (University of Washington)",
+        "Académie royale des sciences de Suède"
+      ],
+      "impact": "Plus de deux millions de personnes de 190 pays ont utilisé AlphaFold2 (octobre 2024), par exemple pour comprendre la résistance aux antibiotiques ou imaginer des enzymes capables de décomposer le plastique.",
+      "before_after": "Avant : des années de laboratoire pour une structure. Après : une prédiction en quelques minutes, à vérifier par l'expérience.",
+      "remaining_challenges": "Une structure prédite n'est pas un médicament : validations expérimentales et essais cliniques restent nécessaires.",
+      "museum_description": "Un problème que les biologistes se posaient depuis un demi-siècle, résolu par une IA.",
+      "exhibition_experience": "Atelier de pliage : le visiteur replie une protéine à la main, puis compare avec la prédiction d'AlphaFold.",
+      "sources": [
+        "S015"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Communiqué officiel du comité Nobel ; une seconde source indépendante (article Nature/Science) sera ajoutée à l'étape 2.",
+      "keywords": [
+        "AlphaFold",
+        "protéines",
+        "Nobel",
+        "DeepMind",
+        "biologie",
+        "IA"
+      ],
+      "importance": 5,
+      "suggested_visual": "Protéine 3D manipulable",
+      "milestones": [
+        {
+          "year": 2003,
+          "stage": "Invention",
+          "label": "Baker conçoit une protéine inédite (Top7)"
+        },
+        {
+          "year": 2020,
+          "stage": "Démonstration scientifique",
+          "label": "Présentation d'AlphaFold2"
+        },
+        {
+          "year": 2024,
+          "stage": "Reconnaissance",
+          "label": "9 oct. : prix Nobel de chimie"
+        }
+      ],
+      "source_urls": [
+        "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+      ]
+    },
+    {
+      "id": "TECH-F001",
+      "capsule": "technology",
+      "title": "Des médicaments conçus sur mesure par l'IA",
+      "year": 2035,
+      "period": "2026-2046",
+      "status": "FUTURE_SCENARIO",
+      "type": "Experiment",
+      "problem": "Découvrir un médicament prend très longtemps ; beaucoup de maladies manquent de traitements.",
+      "historical_context": "AlphaFold2 prédit les structures de protéines et la conception de protéines progresse depuis 2003.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : des protéines conçues par ordinateur servent de médicaments, vaccins, capteurs ou enzymes dépolluantes.",
+      "how_it_works": "L'IA propose des séquences correspondant à une fonction visée, qui sont ensuite fabriquées et testées en laboratoire.",
+      "people_and_organizations": [
+        "Laboratoires de biologie computationnelle",
+        "Entreprises pharmaceutiques",
+        "Chercheurs en IA"
+      ],
+      "impact": "Réduire les délais de développement et ouvrir de nouveaux traitements.",
+      "before_after": "Aujourd'hui : prédiction de structure. Scénario : conception complète à la demande.",
+      "remaining_challenges": "Validation expérimentale, sécurité, coût, accès aux outils, usages détournés.",
+      "museum_description": "Et si l'on pouvait commander une protéine comme on commande une pièce sur plan ?",
+      "exhibition_experience": "Atelier de conception : le visiteur définit une fonction (cibler un virus) et assemble une protéine virtuelle.",
+      "sources": [
+        "S015"
+      ],
+      "confidence_level": "MEDIUM",
+      "confidence_justification": "Fondé sur des travaux récompensés ; échéance hypothétique.",
+      "keywords": [
+        "IA",
+        "protéines",
+        "médicaments",
+        "conception"
+      ],
+      "importance": 4,
+      "suggested_visual": "Protéine générée interactive",
+      "horizon": "Moyen terme (2031-2038)",
+      "scientific_foundation": "Prix Nobel de chimie 2024 ; usages déjà cités : médicaments, vaccins, nanomatériaux, capteurs, enzymes dégradant le plastique.",
+      "development_roadmap": [
+        "Améliorer la précision des modèles",
+        "Tests en laboratoire à grande échelle",
+        "Cadres de sécurité et de régulation"
+      ],
+      "risks_and_limitations": "Échecs en laboratoire, biosécurité, concentration des moyens de calcul.",
+      "awareness_message": "Comprendre l'IA aujourd'hui, c'est pouvoir en orienter les usages demain.",
+      "year_type": "estimated_target",
+      "disclaimer": "SCÉNARIO FUTUR POSSIBLE : ce n'est pas un événement réel. Hypothèse fondée sur des recherches existantes.",
+      "source_urls": [
+        "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+      ]
+    },
+    {
+      "id": "CLIMATE-001",
+      "capsule": "climate",
+      "title": "L'Accord de Paris : tous les pays réunis contre le dérèglement climatique",
+      "year": 2015,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Human Achievement",
+      "problem": "Le changement climatique d'origine humaine menace les sociétés et les écosystèmes ; les accords précédents, comme le Protocole de Kyoto, ne couvraient pas toutes les nations.",
+      "historical_context": "L'Accord de Paris a, dans les faits, remplacé le Protocole de Kyoto comme principal instrument mondial de lutte contre le changement climatique ; il est issu de la COP21 de Paris.",
+      "solution": "Le 12 décembre 2015, les pays parties à la CCNUCC adoptent l'Accord de Paris, premier accord à réunir tous les pays autour d'un objectif commun : maintenir le réchauffement nettement sous 2 °C. Il est ouvert à la signature le 22 avril 2016 et entre en vigueur le 4 novembre 2016.",
+      "how_it_works": "Chaque pays fixe ses propres engagements climatiques ; l'accord prévoit aussi un financement pour aider les pays en développement à réduire leurs émissions et à s'adapter.",
+      "people_and_organizations": [
+        "CCNUCC (UNFCCC)",
+        "195 Parties à l'adoption",
+        "Nations unies"
+      ],
+      "impact": "L'accord a lancé des solutions bas-carbone et de nouveaux marchés. En 2023, le premier bilan mondial (global stocktake) a été conclu à la COP28.",
+      "before_after": "Avant : engagements limités à certains pays. Après : un cadre universel, juridiquement contraignant, avec un premier bilan mondial en 2023.",
+      "remaining_challenges": "La CCNUCC reconnaît que l'action climatique doit encore être massivement renforcée pour atteindre les objectifs de l'accord. Au 27 janvier 2026, 194 Parties étaient liées à l'accord.",
+      "museum_description": "195 pays, une même table, un même objectif : l'accord qui a mis tout le monde dans le même bateau.",
+      "exhibition_experience": "Table de négociation interactive : le visiteur endosse le rôle d'un pays, fixe son engagement et voit l'effet cumulé sur la courbe de température.",
+      "sources": [
+        "S016",
+        "S017",
+        "S018",
+        "S044"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Plusieurs sources officielles ONU/CCNUCC concordantes.",
+      "keywords": [
+        "Accord de Paris",
+        "COP21",
+        "climat",
+        "CCNUCC",
+        "2 °C",
+        "bilan mondial"
+      ],
+      "importance": 5,
+      "suggested_visual": "Courbe de température interactive et carte des pays signataires",
+      "milestones": [
+        {
+          "year": 2015,
+          "stage": "Adoption",
+          "label": "12 déc. : adoption à la COP21"
+        },
+        {
+          "year": 2016,
+          "stage": "Signature",
+          "label": "22 avr. : ouverture à la signature"
+        },
+        {
+          "year": 2016,
+          "stage": "Entrée en vigueur",
+          "label": "4 nov."
+        },
+        {
+          "year": 2023,
+          "stage": "Bilan",
+          "label": "Premier bilan mondial à la COP28"
+        }
+      ],
+      "source_urls": [
+        "https://unfccc.int/process-and-meetings/the-Paris-agreement",
+        "https://legal.un.org/avl/ha/pa/pa.html",
+        "https://www.un.org/en/climatechange/paris-agreement",
+        "https://unfccc.int/fr/node/13935"
+      ]
+    },
+    {
+      "id": "CLIMATE-002",
+      "capsule": "climate",
+      "title": "Cadre de Kunming-Montréal : protéger 30 % de la planète d'ici 2030",
+      "year": 2022,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Human Achievement",
+      "problem": "La perte de biodiversité se poursuit à un rythme alarmant ; les objectifs du plan stratégique 2011-2020 de la Convention sur la diversité biologique n'ont pas été pleinement atteints.",
+      "historical_context": "Après plus de quatre ans de négociations, la COP15 de la CDB (présidée par la Chine, accueillie à Montréal) s'achève le 19 décembre 2022.",
+      "solution": "Les pays adoptent le Cadre mondial de la biodiversité de Kunming-Montréal : 4 objectifs pour 2050 et 23 cibles pour 2030, dont protéger au moins 30 % des terres, eaux intérieures, zones côtières et océans, et restaurer 30 % des écosystèmes dégradés.",
+      "how_it_works": "Chaque pays fixe des cibles nationales, les met en oeuvre et rend compte ; un examen mondial collectif est prévu (rapports nationaux attendus fin février 2026 et juin 2029).",
+      "people_and_organizations": [
+        "Convention sur la diversité biologique (CDB)",
+        "Chine (présidence)",
+        "Canada (hôte)",
+        "PNUE",
+        "Fonds pour l'environnement mondial (fonds GBF)"
+      ],
+      "impact": "C'est la plus grande cible de protection par zones jamais adoptée. Au moment de l'adoption, environ 17 % des terres étaient protégées (les chiffres marins varient selon les sources officielles).",
+      "before_after": "Avant : des objectifs non atteints, sans cible chiffrée mondiale pour les aires protégées. Après : cible 30x30 et objectifs financiers (200 milliards de dollars par an mobilisés, dont 30 milliards par an de flux internationaux vers les pays en développement d'ici 2030).",
+      "remaining_challenges": "Le financement manque : la CDB cite un déficit d'environ 700 milliards de dollars par an. La mise en oeuvre dépend de l'engagement des pays et du respect des droits des peuples autochtones.",
+      "museum_description": "Un million d'espèces menacées, un plan mondial pour inverser la tendance : saurons-nous tenir parole en 2030 ?",
+      "exhibition_experience": "Planisphère interactif : le visiteur colorie 30 % de la planète et voit les zones à protéger en priorité.",
+      "sources": [
+        "S019",
+        "S020",
+        "S021"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Sources officielles CBD/PNUE ; chiffres marins différents entre sources (8 % ou 10 %), donc non retenus.",
+      "keywords": [
+        "biodiversité",
+        "30x30",
+        "COP15",
+        "CDB",
+        "Kunming-Montréal",
+        "conservation"
+      ],
+      "importance": 5,
+      "suggested_visual": "Planisphère avec zones protégées",
+      "milestones": [
+        {
+          "year": 2022,
+          "stage": "Adoption",
+          "label": "19 déc. : adoption à Montréal"
+        },
+        {
+          "year": 2026,
+          "stage": "Suivi",
+          "label": "Rapports nationaux attendus fin février"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbd.int/article/cop15-cbd-press-release-final-19dec2022",
+        "https://www.cbd.int/biodiversityplan",
+        "https://www.unep.org/news-and-stories/story/cop15-ends-landmark-biodiversity-agreement"
+      ]
+    },
+    {
+      "id": "CLIMATE-F001",
+      "capsule": "climate",
+      "title": "30 % de la planète protégée et 30 % restaurée",
+      "year": 2030,
+      "period": "2026-2046",
+      "status": "FUTURE_SCENARIO",
+      "type": "Experiment",
+      "problem": "La biodiversité décline et le financement de sa protection est insuffisant.",
+      "historical_context": "Le Cadre de Kunming-Montréal (2022) fixe des cibles à l'horizon 2030.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : les pays atteignent les cibles de protection et de restauration de 30 %, avec des financements à la hauteur.",
+      "how_it_works": "Cibles nationales, suivi par rapports, nouveaux financements et participation des peuples autochtones.",
+      "people_and_organizations": [
+        "Gouvernements",
+        "CDB",
+        "Peuples autochtones et communautés locales",
+        "Fonds GBF"
+      ],
+      "impact": "Écosystèmes plus résilients, ressources naturelles mieux préservées.",
+      "before_after": "2022 : environ 17 % des terres protégées. Scénario : 30 %.",
+      "remaining_challenges": "Déficit de financement d'environ 700 milliards de dollars par an, application locale, conflits d'usage.",
+      "museum_description": "Un pari mondial : rendre à la nature la moitié de ce qu'elle a perdu.",
+      "exhibition_experience": "Jeu de gestion : le visiteur répartit budget et territoires pour atteindre 30x30.",
+      "sources": [
+        "S019",
+        "S020",
+        "S021"
+      ],
+      "confidence_level": "MEDIUM",
+      "confidence_justification": "Objectif officiel, mais son atteinte n'est pas garantie.",
+      "keywords": [
+        "biodiversité",
+        "30x30",
+        "restauration",
+        "2030"
+      ],
+      "importance": 4,
+      "suggested_visual": "Planisphère qui se colore",
+      "horizon": "Court terme (2026-2030)",
+      "scientific_foundation": "Cadre mondial de la biodiversité adopté en 2022 ; cibles chiffrées à 2030.",
+      "development_roadmap": [
+        "Stratégies nationales",
+        "Rapports à 2026 et 2029",
+        "Financement mobilisé"
+      ],
+      "risks_and_limitations": "Manque de moyens, de volonté politique et de suivi.",
+      "awareness_message": "Soutenir les aires protégées et consommer de façon responsable.",
+      "year_type": "estimated_target",
+      "disclaimer": "SCÉNARIO FUTUR POSSIBLE : ce n'est pas un événement réel. Hypothèse fondée sur des recherches existantes.",
+      "source_urls": [
+        "https://www.cbd.int/article/cop15-cbd-press-release-final-19dec2022",
+        "https://www.cbd.int/biodiversityplan",
+        "https://www.unep.org/news-and-stories/story/cop15-ends-landmark-biodiversity-agreement"
+      ]
+    },
+    {
+      "id": "SPACE-001",
+      "capsule": "space",
+      "title": "James Webb : l'univers infrarouge dévoilé",
+      "year": 2022,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Innovation",
+      "problem": "Les premières galaxies et les atmosphères des exoplanètes sont invisibles dans la lumière visible ; il fallait un télescope infrarouge plus puissant que Hubble.",
+      "historical_context": "Après un voyage d'environ un million de miles jusqu'à son point d'observation, le télescope spatial James Webb, fruit d'un partenariat NASA-ESA-CSA, est prêt à commencer ses observations.",
+      "solution": "Le 12 juillet 2022, la NASA et ses partenaires publient les premières images en couleur et données spectroscopiques de Webb, dont le « Premier champ profond » de l'amas de galaxies SMACS 0723.",
+      "how_it_works": "Un miroir segmenté de grande taille capte l'infrarouge, que les instruments transforment en images et spectres ; les astronomes ajoutent des couleurs pour le rendre visible à l'oeil.",
+      "people_and_organizations": [
+        "NASA",
+        "ESA",
+        "Agence spatiale canadienne (CSA)",
+        "STScI",
+        "Goddard Space Flight Center"
+      ],
+      "impact": "Début des opérations scientifiques générales de Webb. L'Europe obtient au minimum 15 % du temps d'observation, comme pour Hubble.",
+      "before_after": "Avant : des galaxies lointaines floues ou invisibles. Après : des images infrarouges profondes et nettes, et des spectres d'une exoplanète.",
+      "remaining_challenges": "Les découvertes ne font que commencer ; il faut des années pour exploiter les données et dépasser les limites d'une seule mission.",
+      "museum_description": "Remonter le temps jusqu'aux toutes premières lumières de l'Univers.",
+      "exhibition_experience": "Curseur « visible / infrarouge » : le visiteur passe d'une image de Hubble à celle de Webb pour révéler des galaxies cachées.",
+      "sources": [
+        "S022",
+        "S023",
+        "S039"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Sources primaires NASA et ESA.",
+      "keywords": [
+        "James Webb",
+        "JWST",
+        "infrarouge",
+        "galaxies",
+        "exoplanètes",
+        "NASA",
+        "ESA"
+      ],
+      "importance": 5,
+      "suggested_visual": "Comparaison Hubble/Webb avec curseur",
+      "milestones": [
+        {
+          "year": 2022,
+          "stage": "Premières images scientifiques",
+          "label": "12 juil. : publication des premières images"
+        }
+      ],
+      "source_urls": [
+        "https://nasa.gov/news-release/nasa-reveals-webb-telescopes-first-images-of-unseen-universe",
+        "https://www.esa.int/Science_Exploration/Space_Science/Webb/First_images_from_Webb_telescope_reveal_unseen_universe",
+        "https://www.nationalgeographic.com/science/article/first-image-from-nasas-webb-telescope-is-our-deepest-view-of-the-universe"
+      ]
+    },
+    {
+      "id": "SPACE-002",
+      "capsule": "space",
+      "title": "DART : l'humanité dévie un astéroïde pour la première fois",
+      "year": 2022,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Experiment",
+      "problem": "Un astéroïde dangereux pourrait un jour menacer la Terre ; on n'avait jamais testé en vrai une technique de déviation.",
+      "historical_context": "La mission DART (Double Asteroid Redirection Test), pilotée par le laboratoire APL de Johns Hopkins pour la NASA, a été lancée en 2021 vers le système Didymos-Dimorphos, qui ne menaçait pas la Terre.",
+      "solution": "Le 26 septembre 2022, la sonde percute volontairement Dimorphos. Le 11 octobre 2022, la NASA confirme que l'orbite de Dimorphos autour de Didymos a été raccourcie d'environ 32 minutes.",
+      "how_it_works": "Une sonde percute l'astéroïde à grande vitesse et lui transfère de l'énergie (impacteur cinétique) ; la NASA a mesuré ensuite le changement de période orbitale depuis la Terre.",
+      "people_and_organizations": [
+        "NASA (Planetary Defense)",
+        "Johns Hopkins APL",
+        "ESA (mission de suivi)"
+      ],
+      "impact": "Le seuil de succès était de 73 secondes ; le résultat l'a dépassé de plus de 25 fois. C'est la première fois que l'humanité modifie l'orbite d'un corps céleste.",
+      "before_after": "Avant : une idée théorique. Après : une démonstration réelle, mesurée depuis la Terre.",
+      "remaining_challenges": "Un seul test sur un astéroïde précis ; la technique devra être validée sur d'autres types d'astéroïdes. Une mission de l'ESA doit étudier le cratère et le système.",
+      "museum_description": "Pour la première fois, l'humanité a changé la trajectoire d'un objet du Système solaire.",
+      "exhibition_experience": "Simulateur : le visiteur choisit la vitesse et l'angle d'impact pour dévier un astéroïde virtuel.",
+      "sources": [
+        "S024",
+        "S025",
+        "S040"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Sources primaires NASA et APL.",
+      "keywords": [
+        "DART",
+        "astéroïde",
+        "défense planétaire",
+        "Dimorphos",
+        "NASA"
+      ],
+      "importance": 5,
+      "suggested_visual": "Animation de l'impact et de la nouvelle orbite",
+      "milestones": [
+        {
+          "year": 2021,
+          "stage": "Lancement",
+          "label": "Lancement de DART"
+        },
+        {
+          "year": 2022,
+          "stage": "Expérience",
+          "label": "26 sept. : impact"
+        },
+        {
+          "year": 2022,
+          "stage": "Résultat confirmé",
+          "label": "11 oct. : changement d'orbite confirmé"
+        }
+      ],
+      "source_urls": [
+        "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space",
+        "https://www.jhuapl.edu/PressRelease/221011-dart-mission-impact-changed-asteroids-motion-in-space",
+        "https://www.nbcnews.com/science/space/nasa-says-successfully-changed-asteroids-path-test-planetary-defense-rcna51738"
+      ]
+    },
+    {
+      "id": "SPACE-F001",
+      "capsule": "space",
+      "title": "Un bouclier planétaire opérationnel contre les astéroïdes",
+      "year": 2035,
+      "period": "2026-2046",
+      "status": "FUTURE_SCENARIO",
+      "type": "Experiment",
+      "problem": "Un astéroïde dangereux découvert tardivement pourrait ne laisser que peu de temps pour réagir.",
+      "historical_context": "DART a dévié Dimorphos en 2022 ; une mission européenne de suivi doit étudier le résultat.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : un réseau de détection et un système de déviation testé sur plusieurs types d'astéroïdes.",
+      "how_it_works": "Télescopes pour détecter tôt, calcul des trajectoires et impacteurs cinétiques validés.",
+      "people_and_organizations": [
+        "NASA",
+        "ESA",
+        "Agences spatiales partenaires"
+      ],
+      "impact": "Capacité de réponse à une menace d'impact, même rare.",
+      "before_after": "Aujourd'hui : une démonstration unique. Scénario : capacité éprouvée.",
+      "remaining_challenges": "Coût, coopération internationale, diversité des astéroïdes, délais d'alerte.",
+      "museum_description": "Pour la première fois, nous pouvons défendre la planète : encore faut-il s'y préparer.",
+      "exhibition_experience": "Simulateur de crise : le visiteur dispose de 10 ans, 5 ans ou 1 an pour choisir sa réponse.",
+      "sources": [
+        "S024",
+        "S025",
+        "S040"
+      ],
+      "confidence_level": "MEDIUM",
+      "confidence_justification": "Fondé sur une démonstration réelle ; calendrier hypothétique.",
+      "keywords": [
+        "défense planétaire",
+        "astéroïdes",
+        "DART",
+        "scénario"
+      ],
+      "importance": 4,
+      "suggested_visual": "Simulateur de trajectoire",
+      "horizon": "Moyen terme (2031-2038)",
+      "scientific_foundation": "Mission DART (2022) ; suivi européen annoncé.",
+      "development_roadmap": [
+        "Analyser les données de DART",
+        "Missions de test supplémentaires",
+        "Amélioration de la détection"
+      ],
+      "risks_and_limitations": "Un seul test à ce jour ; incertitudes sur la composition des astéroïdes.",
+      "awareness_message": "La prévention scientifique coûte peu comparée aux catastrophes qu'elle peut éviter.",
+      "year_type": "estimated_target",
+      "disclaimer": "SCÉNARIO FUTUR POSSIBLE : ce n'est pas un événement réel. Hypothèse fondée sur des recherches existantes.",
+      "source_urls": [
+        "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space",
+        "https://www.jhuapl.edu/PressRelease/221011-dart-mission-impact-changed-asteroids-motion-in-space",
+        "https://www.nbcnews.com/science/space/nasa-says-successfully-changed-asteroids-path-test-planetary-defense-rcna51738"
+      ]
+    },
+    {
+      "id": "SOCIETY-001",
+      "capsule": "society",
+      "title": "La Convention relative aux droits des personnes handicapées",
+      "year": 2006,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Human Achievement",
+      "problem": "Les personnes handicapées subissaient des violations de leurs droits ; on pouvait soutenir qu'elles étaient déjà couvertes par les traités existants, mais la réalité était très différente.",
+      "historical_context": "La convention a été négociée en huit sessions d'un comité ad hoc de l'Assemblée générale de 2002 à 2006, ce qui en fait le traité de droits humains négocié le plus rapidement.",
+      "solution": "Le 13 décembre 2006, l'Assemblée générale de l'ONU adopte par consensus la Convention (résolution A/RES/61/106). Ouverte à la signature le 30 mars 2007, elle entre en vigueur le 3 mai 2008, après la 20e ratification.",
+      "how_it_works": "Les États qui la ratifient s'engagent à respecter les droits des personnes handicapées ; un Comité d'experts surveille l'application (ses douze premiers membres ont été élus le 3 novembre 2008).",
+      "people_and_organizations": [
+        "Assemblée générale des Nations unies",
+        "Comité ad hoc",
+        "Organisations de personnes handicapées",
+        "Comité des droits des personnes handicapées"
+      ],
+      "impact": "Premier traité complet de droits humains du XXIe siècle, et premier ouvert à la signature d'organisations régionales d'intégration. Début mai 2008, 127 pays l'avaient signé et 25 ratifié.",
+      "before_after": "Avant : des droits dispersés dans les textes généraux. Après : un traité spécifique reconnaissant la dignité, l'autonomie et la participation.",
+      "remaining_challenges": "L'écart entre le texte et la vie quotidienne (accessibilité, emploi, éducation) reste le principal défi ; sources chiffrées à ajouter à l'étape 2.",
+      "museum_description": "« Rien sur nous sans nous » : un traité écrit avec les personnes concernées.",
+      "exhibition_experience": "Parcours accessible : le visiteur franchit un lieu public virtuel avec différents handicaps et débloque des aménagements.",
+      "sources": [
+        "S026",
+        "S027",
+        "S028"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Sources officielles ONU concordantes.",
+      "keywords": [
+        "handicap",
+        "droits humains",
+        "ONU",
+        "CDPH",
+        "inclusion",
+        "accessibilité"
+      ],
+      "importance": 4,
+      "suggested_visual": "Frise 2002-2008 et carte des ratifications",
+      "milestones": [
+        {
+          "year": 2006,
+          "stage": "Adoption",
+          "label": "13 déc."
+        },
+        {
+          "year": 2007,
+          "stage": "Signature",
+          "label": "30 mars"
+        },
+        {
+          "year": 2008,
+          "stage": "Entrée en vigueur",
+          "label": "3 mai"
+        }
+      ],
+      "source_urls": [
+        "https://social.desa.un.org/issues/disability/convention-on-the-rights-of-persons-with-disabilities-crpd",
+        "https://news.un.org/en/story/2008/05/258222",
+        "https://legal.un.org/avl/pdf/ha/crpd/crpd_ph_e.pdf"
+      ]
+    },
+    {
+      "id": "SOCIETY-F001",
+      "capsule": "society",
+      "title": "Une société accessible par conception",
+      "year": 2040,
+      "period": "2026-2046",
+      "status": "FUTURE_SCENARIO",
+      "type": "Experiment",
+      "problem": "Beaucoup d'espaces, de services et d'outils numériques restent difficiles d'accès pour les personnes handicapées.",
+      "historical_context": "La Convention de 2006 reconnaît le droit à la pleine participation ; son application varie selon les pays.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : l'accessibilité devient la norme dès la conception des bâtiments, services publics et technologies.",
+      "how_it_works": "Normes de conception universelle, participation des personnes concernées et contrôles réguliers.",
+      "people_and_organizations": [
+        "États",
+        "Organisations de personnes handicapées",
+        "Entreprises et collectivités"
+      ],
+      "impact": "Plus d'autonomie, plus de participation à l'emploi, l'éducation et la vie publique.",
+      "before_after": "Aujourd'hui : aménagements souvent ajoutés après coup. Scénario : accessibilité intégrée.",
+      "remaining_challenges": "Coûts perçus, formation, inégalités entre pays.",
+      "museum_description": "Une ville conçue pour tout le monde est meilleure pour chacun.",
+      "exhibition_experience": "Atelier de conception : le visiteur dessine une rue et reçoit les retours de différents usagers.",
+      "sources": [
+        "S026",
+        "S027",
+        "S028"
+      ],
+      "confidence_level": "MEDIUM",
+      "confidence_justification": "Fondé sur un traité réel ; scénario d'application généralisée hypothétique.",
+      "keywords": [
+        "accessibilité",
+        "conception universelle",
+        "handicap",
+        "inclusion"
+      ],
+      "importance": 4,
+      "suggested_visual": "Rue accessible interactive",
+      "horizon": "Long terme (2039-2046)",
+      "scientific_foundation": "Convention relative aux droits des personnes handicapées (2006) et son comité de suivi.",
+      "development_roadmap": [
+        "Appliquer les normes",
+        "Associer les personnes concernées",
+        "Mesurer les progrès"
+      ],
+      "risks_and_limitations": "Faible application, manque de financement.",
+      "awareness_message": "Demander l'accessibilité autour de soi, dans les lieux et les services numériques.",
+      "year_type": "estimated_target",
+      "disclaimer": "SCÉNARIO FUTUR POSSIBLE : ce n'est pas un événement réel. Hypothèse fondée sur des recherches existantes.",
+      "source_urls": [
+        "https://social.desa.un.org/issues/disability/convention-on-the-rights-of-persons-with-disabilities-crpd",
+        "https://news.un.org/en/story/2008/05/258222",
+        "https://legal.un.org/avl/pdf/ha/crpd/crpd_ph_e.pdf"
+      ]
+    },
+    {
+      "id": "TRANSPORT-001",
+      "capsule": "transport",
+      "title": "La voiture électrique devient un phénomène mondial",
+      "year": 2024,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Innovation",
+      "problem": "Le transport routier dépend du pétrole et contribue aux émissions et à la pollution de l'air.",
+      "historical_context": "Les ventes de voitures électriques sont passées de volumes modestes à plusieurs millions par an : en 2024, les seules ventes supplémentaires par rapport à 2023 (3,5 millions) dépassent les ventes totales de 2020.",
+      "solution": "Progrès des batteries, politiques publiques et offre de modèles : plus de 17 millions de voitures électriques vendues en 2024 (plus de 20 % du marché mondial pour la première fois) et environ 21 millions en 2025 (un quart des ventes).",
+      "how_it_works": "Un moteur électrique alimenté par une batterie rechargeable remplace le moteur thermique ; le rendement est plus élevé, sans émission à l'échappement.",
+      "people_and_organizations": [
+        "Agence internationale de l'énergie (IEA)",
+        "Constructeurs chinois, européens et américains",
+        "Gouvernements (incitations)"
+      ],
+      "impact": "Fin 2024, le parc atteignait presque 58 millions de voitures électriques (environ 4 % du parc), ce qui évitait plus d'un million de barils de pétrole par jour.",
+      "before_after": "Avant : voitures électriques marginales. Après : plus d'une voiture vendue sur cinq dans le monde en 2024, et près d'une sur deux en Chine.",
+      "remaining_challenges": "Inégalités : en Inde, la part des voitures électriques n'atteignait qu'environ 2 % en 2024 ; aux États-Unis, la croissance est passée de 40 % en 2023 à 10 % en 2024. Prix, bornes de recharge et minerais restent des enjeux.",
+      "museum_description": "En moins de vingt ans, la voiture électrique est passée de curiosité à produit de masse.",
+      "exhibition_experience": "Course de ventes : le visiteur fait défiler 2014-2025 pour voir grandir la part des voitures électriques pays par pays.",
+      "sources": [
+        "S029",
+        "S030",
+        "S037",
+        "S038"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Données de l'Agence internationale de l'énergie, source de référence.",
+      "keywords": [
+        "voiture électrique",
+        "IEA",
+        "mobilité",
+        "batteries",
+        "transport",
+        "climat"
+      ],
+      "importance": 5,
+      "suggested_visual": "Graphique animé des ventes 2014-2025",
+      "milestones": [
+        {
+          "year": 2024,
+          "stage": "Adoption à grande échelle",
+          "label": "Plus de 17 millions de ventes"
+        },
+        {
+          "year": 2025,
+          "stage": "Adoption à grande échelle",
+          "label": "Environ 21 millions de ventes"
+        }
+      ],
+      "source_urls": [
+        "https://www.iea.org/reports/global-ev-outlook-2025/executive-summary",
+        "https://www.iea.org/reports/global-energy-review-2026/technology-electric-vehicles",
+        "https://www.iea.org/news/more-than-one-in-four-cars-sold-worldwide-this-year-is-set-to-be-electric-as-ev-sales-continue-to-grow",
+        "https://www.iea.org/reports/global-ev-outlook-2025/trends-in-the-electric-car-industry"
+      ]
+    },
+    {
+      "id": "TRANSPORT-F001",
+      "capsule": "transport",
+      "title": "La mobilité électrique pour toutes et tous",
+      "year": 2035,
+      "period": "2026-2046",
+      "status": "FUTURE_SCENARIO",
+      "type": "Experiment",
+      "problem": "Les voitures électriques se vendent surtout dans quelques grands marchés, et restent chères dans de nombreux pays.",
+      "historical_context": "Ventes mondiales de plus de 17 millions en 2024 ; l'Inde reste à environ 2 % de part en 2024 ; Asie du Sud-Est en forte croissance en 2025.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : des véhicules électriques abordables, un réseau de recharge étendu et des transports publics électrifiés partout.",
+      "how_it_works": "Batteries moins chères, réseaux électriques renouvelables, recharge intelligente, véhicules adaptés (deux- et trois-roues, bus).",
+      "people_and_organizations": [
+        "Constructeurs",
+        "Gouvernements",
+        "Opérateurs d'énergie",
+        "IEA"
+      ],
+      "impact": "Moins de pollution urbaine, moins de pétrole consommé.",
+      "before_after": "Aujourd'hui : adoption inégale. Scénario : adoption large, y compris dans les pays émergents.",
+      "remaining_challenges": "Prix, réseaux électriques, minerais critiques, recyclage des batteries, places dans les villes.",
+      "museum_description": "Une mobilité propre n'est vraiment réussie que si chacun peut en profiter.",
+      "exhibition_experience": "Planificateur de ville : le visiteur choisit voitures, bus, vélos et bornes pour réduire la pollution.",
+      "sources": [
+        "S029",
+        "S030",
+        "S037",
+        "S038"
+      ],
+      "confidence_level": "MEDIUM",
+      "confidence_justification": "Projection s'appuyant sur des données réelles ; la part de 40 % est une estimation IEA relayée par la presse (à vérifier).",
+      "keywords": [
+        "mobilité électrique",
+        "villes",
+        "transition",
+        "accès"
+      ],
+      "importance": 4,
+      "suggested_visual": "Maquette de ville animée",
+      "horizon": "Moyen terme (2031-2038)",
+      "scientific_foundation": "Données IEA sur les ventes mondiales ; l'IEA envisageait plus de 40 % de parts de ventes en 2030 selon les politiques actuelles.",
+      "development_roadmap": [
+        "Réduire le coût des batteries",
+        "Déployer la recharge",
+        "Électrifier bus et deux-roues"
+      ],
+      "risks_and_limitations": "Politiques instables, approvisionnement en minerais.",
+      "awareness_message": "Choisir, quand c'est possible, transports partagés ou électriques.",
+      "year_type": "estimated_target",
+      "disclaimer": "SCÉNARIO FUTUR POSSIBLE : ce n'est pas un événement réel. Hypothèse fondée sur des recherches existantes.",
+      "source_urls": [
+        "https://www.iea.org/reports/global-ev-outlook-2025/executive-summary",
+        "https://www.iea.org/reports/global-energy-review-2026/technology-electric-vehicles",
+        "https://www.iea.org/news/more-than-one-in-four-cars-sold-worldwide-this-year-is-set-to-be-electric-as-ev-sales-continue-to-grow",
+        "https://www.iea.org/reports/global-ev-outlook-2025/trends-in-the-electric-car-industry"
+      ]
+    },
+    {
+      "id": "CULTURE-001",
+      "capsule": "culture",
+      "title": "La Décennie internationale des langues autochtones",
+      "year": 2019,
+      "period": "2006-2026",
+      "status": "REAL",
+      "type": "Human Achievement",
+      "problem": "De nombreuses langues autochtones disparaissent, entraînant la perte de savoirs, de cultures et d'identités.",
+      "historical_context": "2019 avait été proclamée Année internationale des langues autochtones ; la Décennie en est une conséquence directe.",
+      "solution": "En décembre 2019, l'Assemblée générale de l'ONU (résolution A/RES/74/135) proclame la période 2022-2032 Décennie internationale des langues autochtones, avec l'UNESCO comme agence chef de file. Le lancement officiel a lieu à l'UNESCO, à Paris, le 13 décembre 2022.",
+      "how_it_works": "Un Plan d'action mondial, élaboré avec des consultations des peuples autochtones, guide la préservation, la revitalisation et la promotion des langues.",
+      "people_and_organizations": [
+        "Assemblée générale de l'ONU",
+        "UNESCO",
+        "UN DESA",
+        "Forum permanent sur les questions autochtones",
+        "Communautés autochtones"
+      ],
+      "impact": "Création d'une communauté mondiale et d'un cadre d'action pour les langues autochtones.",
+      "before_after": "Avant : alertes dispersées. Après : une décennie dédiée avec un plan d'action.",
+      "remaining_challenges": "Il est trop tôt pour mesurer les résultats ; les indicateurs de réussite (nombre de locuteurs, transmission aux enfants) devront être documentés à l'étape 2.",
+      "museum_description": "Chaque langue qui disparaît emporte une façon unique de voir le monde.",
+      "exhibition_experience": "Bibliothèque sonore : le visiteur écoute de courtes phrases dans des langues menacées, avec le consentement des communautés.",
+      "sources": [
+        "S031",
+        "S032",
+        "S041"
+      ],
+      "confidence_level": "HIGH",
+      "confidence_justification": "Sources officielles ONU/UNESCO ; jour exact de la proclamation à confirmer.",
+      "keywords": [
+        "langues autochtones",
+        "UNESCO",
+        "patrimoine",
+        "ONU",
+        "culture"
+      ],
+      "importance": 4,
+      "suggested_visual": "Carte des langues menacées",
+      "milestones": [
+        {
+          "year": 2019,
+          "stage": "Proclamation",
+          "label": "Déc. : résolution A/RES/74/135"
+        },
+        {
+          "year": 2022,
+          "stage": "Lancement",
+          "label": "13 déc. : lancement à Paris"
+        }
+      ],
+      "source_urls": [
+        "https://www.unesco.org/en/decades/indigenous-languages",
+        "https://unesdoc.unesco.org/ark:/48223/pf0000379853",
+        "https://unpfii.desa.un.org/recommendations/un-general-assembly-unesco-desa"
+      ]
+    },
+    {
+      "id": "CULTURE-F001",
+      "capsule": "culture",
+      "title": "Une archive vivante pour chaque langue en danger",
+      "year": 2032,
+      "period": "2026-2046",
+      "status": "FUTURE_SCENARIO",
+      "type": "Experiment",
+      "problem": "Des langues disparaissent avant d'avoir été documentées et transmises aux jeunes.",
+      "historical_context": "La Décennie internationale des langues autochtones couvre la période 2022-2032.",
+      "solution": "UN SCÉNARIO FUTUR POSSIBLE : des archives numériques créées avec les communautés, des outils d'apprentissage dans leur langue et des contenus éducatifs locaux.",
+      "how_it_works": "Enregistrements, dictionnaires numériques et applications créés et contrôlés par les communautés, avec leur consentement.",
+      "people_and_organizations": [
+        "Communautés autochtones",
+        "UNESCO",
+        "Universités",
+        "Bibliothèques"
+      ],
+      "impact": "Transmission préservée et fierté culturelle renforcée.",
+      "before_after": "Aujourd'hui : documentation inégale. Scénario : chaque langue menacée possède un outil vivant.",
+      "remaining_challenges": "Souveraineté des données, financement, accès au numérique.",
+      "museum_description": "Entendre et parler une langue pour qu'elle continue de vivre.",
+      "exhibition_experience": "Atelier de langue : le visiteur apprend une phrase proposée par une communauté.",
+      "sources": [
+        "S031",
+        "S032",
+        "S041"
+      ],
+      "confidence_level": "MEDIUM",
+      "confidence_justification": "Cohérent avec le plan d'action ; résultats à évaluer.",
+      "keywords": [
+        "langues",
+        "archives numériques",
+        "patrimoine",
+        "éducation"
+      ],
+      "importance": 3,
+      "suggested_visual": "Mur de voix et de langues",
+      "horizon": "Moyen terme (2031-2038)",
+      "scientific_foundation": "Plan d'action mondial de la Décennie 2022-2032 (UNESCO).",
+      "development_roadmap": [
+        "Documenter avec les communautés",
+        "Créer des outils éducatifs",
+        "Évaluer la transmission"
+      ],
+      "risks_and_limitations": "Appropriation des données, manque de locuteurs, fracture numérique.",
+      "awareness_message": "Respecter et soutenir les initiatives portées par les communautés elles-mêmes.",
+      "year_type": "estimated_target",
+      "disclaimer": "SCÉNARIO FUTUR POSSIBLE : ce n'est pas un événement réel. Hypothèse fondée sur des recherches existantes.",
+      "source_urls": [
+        "https://www.unesco.org/en/decades/indigenous-languages",
+        "https://unesdoc.unesco.org/ark:/48223/pf0000379853",
+        "https://unpfii.desa.un.org/recommendations/un-general-assembly-unesco-desa"
+      ]
+    }
+  ]
+}
