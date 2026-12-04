@@ -19,8 +19,13 @@
     <main id="contenu">
       <h1>Hall du musée</h1>
       <p>La scène 3D arrive ici (M2).</p>
+      <button id="btn-pingu" type="button">Aider Pingu</button>
     </main>
 
     <script type="module" src="/src/main.js"></script>
+    <script type="module">
+      import { initPingu } from '/src/pingu.js';
+      initPingu();
+    </script>
   </body>
 </html>
