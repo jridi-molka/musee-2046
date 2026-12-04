@@ -1,5 +1,6 @@
 // Pages légères du musée (M3) : plan de salle, kiosque-fiche, recherche (M5).
 // Aucune dépendance. L'import seul n'affiche rien (voir "Démarrage" en bas).
+import './style.css'; // copilote.html (M5) reçoit le style par ce module
 
 const SALLES_IDS = ['sante', 'espace', 'climat', 'numerique', 'societe'];
 // En dev on revalide, sinon force-cache masque les mises à jour des JSON.
@@ -110,7 +111,7 @@ const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
 // Image SVG du projet, ou rien si l'œuvre n'en a pas.
 function image(o, attributs = {}) {
   if (!o?.image) return null;
-  return el('img', {
+  const img = el('img', {
     src: `/${o.image.replace(/^\//, '')}`,
     alt: o.alt ?? '',
     width: '320',
@@ -118,6 +119,9 @@ function image(o, attributs = {}) {
     decoding: 'async',
     ...attributs,
   });
+  img.addEventListener('error', () => img.replaceWith(attributs.class === 'artefact'
+    ? el('p', { class: 'annee-holo', 'aria-hidden': 'true' }, String(o.annee)) : ''), { once: true });
+  return img;
 }
 
 function listeDesSalles(salles) {
@@ -239,7 +243,7 @@ export function renderFiche(o, voisines = [o], salle) {
   $('#acteurs').textContent = o.acteurs;
   $('#bref').textContent = o.resume;
   const grande = image(o, { class: 'artefact' });
-  $('#artefact').replaceChildren(...(grande ? [grande] : []));
+  $('#artefact').replaceChildren(grande ?? el('p', { class: 'annee-holo', 'aria-hidden': 'true' }, String(o.annee)));
 
   // 4 vignettes autour de l'œuvre courante, puis 3 autres en panneaux.
   const i = voisines.findIndex((x) => x.id === o.id);
@@ -292,9 +296,50 @@ async function pageFiche(id, { salles }) {
   renderFiche(o, await getOeuvresParSalle(o.salle), salles.find((s) => s.id === o.salle));
 }
 
+/* ---------- Frise ---------- */
+
+function etape(o, salles) {
+  const salle = salles.find((s) => s.id === o.salle);
+  const li = el('li', {},
+    el('p', { class: 'code' }, `${o.annee} · ${salle?.nom ?? ''} `, badge(o.epoque)),
+    el('h3', {}, el('a', { href: lienFiche(o) }, o.titre)),
+    el('p', {}, o.resume));
+  if (salle && CSS.supports('color', salle.couleur)) li.style.setProperty('--accent', salle.couleur);
+  return li;
+}
+
+async function pageFrise(_, { oeuvres, salles }) {
+  const form = $('#filtres');
+  const { q, salle, periode, type } = form.elements;
+  salle.append(...salles.map((s) => el('option', { value: s.id }, s.nom)));
+  type.append(...Object.entries(NOMS_TYPES).map(([v, nom]) => el('option', { value: v }, nom)));
+  const demandee = new URLSearchParams(location.search).get('salle');
+  if (salles.some((s) => s.id === demandee)) salle.value = demandee;
+
+  let tour = 0; // ignore un rendu dépassé par une saisie plus récente
+  const actualiser = async () => {
+    const numero = ++tour;
+    const trouves = await rechercheParMotCle(q.value, oeuvres);
+    const liste = await filtrer({ salle: salle.value, periode: periode.value, type: type.value }, trouves);
+    if (numero !== tour) return;
+    $('#statut').textContent = liste.length
+      ? `${pluriel(liste.length, 'résultat')}.` : 'Aucun résultat. Réinitialisez les filtres.';
+    for (const epoque of ['reel', 'futur']) {
+      const partie = liste.filter((o) => o.epoque === epoque);
+      $(`#liste-${epoque}`).replaceChildren(...partie.map((o) => etape(o, salles)));
+    }
+  };
+
+  form.addEventListener('input', actualiser);
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('reset', () => setTimeout(() => { salle.value = ''; actualiser(); }));
+  form.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.preventDefault(); form.reset(); } });
+  await actualiser();
+}
+
 /* ---------- Démarrage ---------- */
 
-const PAGES = { salle: pageSalle, fiche: pageFiche };
+const PAGES = { salle: pageSalle, fiche: pageFiche, frise: pageFrise };
 const afficher = typeof document !== 'undefined' && PAGES[document.body.dataset.page];
 
 if (afficher) {
