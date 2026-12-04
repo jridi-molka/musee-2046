@@ -94,8 +94,9 @@ function construire() {
   champ = panneau.querySelector("#guide-champ");
 
   panneau.querySelector("#guide-fermer").addEventListener("click", fermer);
-    document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && !panneau.hidden) fermer();
+  panneau.addEventListener("keydown", (e) => {
+    e.stopPropagation();
+    if (e.key === "Escape") fermer();
   });
   panneau.querySelector("form").addEventListener("submit", (e) => {
     e.preventDefault();
@@ -106,8 +107,8 @@ function construire() {
   });
 }
 
-export function ouvrirGuide(question = "") {
-  declencheur = document.activeElement;
+export function ouvrirGuide(question = "", origine = document.activeElement) {
+  declencheur = origine;
   if (!panneau) construire();
   panneau.hidden = false;
   if (question) champ.value = question;

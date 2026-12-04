@@ -61,6 +61,7 @@
     <nav class="hud-buttons" aria-label="Commandes du musée">
       <button id="btn-hall" class="btn small hidden" title="Retour au hall (R)">⟲ Hall</button>
       <button id="btn-guide" class="btn small" title="Plan et visite guidée (M)">Plan</button>
+      <a class="btn small" href="/copilote.html" data-guide-chat aria-haspopup="dialog">Guide IA</a>
       <button id="btn-text" class="btn small" title="Version texte (T)">Texte</button>
       <button id="btn-sound" class="btn small" title="Son (V)" aria-pressed="true">Son</button>
       <button id="btn-settings" class="btn small" title="Réglages">⚙</button>
@@ -154,5 +155,6 @@
   <div id="toast" role="alert" class="hidden"></div>
 
   <script type="module" src="./src/main.js"></script>
+  <script type="module" src="/src/guide-bouton.js"></script>
 </body>
 </html>
