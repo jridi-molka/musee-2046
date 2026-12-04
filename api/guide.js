@@ -1,6 +1,10 @@
 // api/guide.js : fonction serverless Vercel
 import oeuvres from "../public/data/oeuvres.json" with { type: "json" };
 const MAX_QUESTION = 300;
+const MOTS_COURANTS = new Set([
+  "avec", "dans", "date", "des", "est", "les", "moi", "par", "parle", "pour",
+  "que", "quel", "quelle", "quelles", "qui", "sur", "une", "oeuvre", "uvres",
+]);
 
 const LIMITE = 10;
 const FENETRE_MS = 60_000;
@@ -35,22 +39,38 @@ function normaliser(texte) {
 }
 
 function trouverFiches(question, max = 5) {
-  const mots = normaliser(question)
+  const mots = new Set(normaliser(question).replaceAll("œ", "oe")
     .split(/[^a-z0-9]+/)
-    .filter((m) => m.length >= 3);
+    .filter((m) => m.length >= 3 && !MOTS_COURANTS.has(m)));
+  const annee = question.match(/\b20\d{2}\b/)?.[0];
 
   return oeuvres
+    .filter((o) => !annee || String(o.annee) === annee)
     .map((o) => {
-      const sac = normaliser(
-        [o.titre, o.resume, o.texte, o.acteurs, o.salle, o.id].join(" ")
-      );
-      const score = mots.filter((m) => sac.includes(m)).length;
+      const titre = new Set(normaliser(o.titre).split(/[^a-z0-9]+/));
+      const contenu = new Set(normaliser(
+        [o.resume, o.texte, o.acteurs, o.salle, o.id].join(" ")
+      ).split(/[^a-z0-9]+/));
+      let score = annee ? 1 : 0;
+      for (const mot of mots) {
+        if (titre.has(mot)) score += 3;
+        else if (contenu.has(mot)) score += 1;
+      }
       return { o, score };
     })
     .filter((x) => x.score > 0)
     .sort((a, b) => b.score - a.score)
     .slice(0, max)
     .map((x) => x.o);
+}
+
+function reponseCatalogue(res, fiches) {
+  const answer = fiches.length
+    ? fiches.map((o) =>
+      `${o.titre} (${o.annee}, ${o.epoque === "reel" ? "réel" : "imaginé"}) — ${o.resume}`
+    ).join("\n")
+    : "Je n’ai trouvé aucune fiche correspondant à ta question.";
+  return res.status(200).json({ answer, mode: "catalogue" });
 }
 
 function formaterFiches(fiches) {
@@ -80,7 +100,7 @@ export default async function handler(req, res) {
       .json({ error: "Trop de questions, réessaie dans une minute" });
   }
 
-  const question = String(req.body?.question ?? "").trim();
+  const question = typeof req.body?.question === "string" ? req.body.question.trim() : "";
   if (!question) {
     return res.status(400).json({ error: "Question vide" });
   }
@@ -88,13 +108,13 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: "Question trop longue" });
   }
 
-  const cle = process.env.GEMINI_API_KEY;
-  const modele = process.env.GEMINI_MODEL;
-  if (!cle || !modele) {
-    return res.status(500).json({ error: "Configuration manquante" });
-  }
+  const fiches = trouverFiches(question);
+  const cle = process.env.GEMINI_API_KEY?.trim();
+  const modele = process.env.GEMINI_MODEL?.trim();
+  if (!cle || !modele || fiches.length === 0) return reponseCatalogue(res, fiches);
 
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${modele}:generateContent`;
+  const idModele = encodeURIComponent(modele.replace(/^models\//, ""));
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${idModele}:generateContent`;
 
   try {
     const reponse = await fetch(url, {
@@ -110,28 +130,30 @@ export default async function handler(req, res) {
                     parts: [
                     {
                 text: `FICHES DU MUSÉE :\n${formaterFiches(
-                  trouverFiches(question)
+                  fiches
                 )}\n\nQUESTION DU VISITEUR : ${question}`,
               },
             ],
           },
         ],
       }),
-      signal: AbortSignal.timeout(8000),
+      signal: AbortSignal.timeout(7000),
     });
 
     if (!reponse.ok) {
-      return res.status(502).json({ error: "Le Guide est indisponible" });
+      console.warn("Guide Gemini : HTTP", reponse.status);
+      return reponseCatalogue(res, fiches);
     }
 
     const data = await reponse.json();
     const answer = data.candidates?.[0]?.content?.parts?.[0]?.text;
     if (!answer) {
-      return res.status(502).json({ error: "Le Guide est indisponible" });
+      return reponseCatalogue(res, fiches);
     }
 
-    return res.status(200).json({ answer });
+    return res.status(200).json({ answer, mode: "ia" });
   } catch {
-    return res.status(502).json({ error: "Le Guide est indisponible" });
+    console.warn("Guide Gemini : appel interrompu");
+    return reponseCatalogue(res, fiches);
   }
 }

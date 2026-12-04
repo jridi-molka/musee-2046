@@ -5,7 +5,7 @@ const STYLE = `
 #guide-panneau header{display:flex;justify-content:space-between;align-items:center;padding:.5rem .75rem;border-bottom:1px solid #345}
 #guide-panneau h2{margin:0;font-size:1rem}
 #guide-messages{overflow-y:auto;padding:.75rem;flex:1;min-height:6rem}
-#guide-messages p{margin:0 0 .6rem}
+#guide-messages p{margin:0 0 .6rem;white-space:pre-line}
 #guide-messages .visiteur{color:#9ad}
 #guide-panneau form{display:flex;gap:.4rem;padding:.5rem;border-top:1px solid #345}
 #guide-panneau input{flex:1;padding:.4rem;font:inherit}
@@ -45,12 +45,13 @@ async function envoyer(question) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ question }),
-      signal: AbortSignal.timeout(10000),
+      signal: AbortSignal.timeout(8000),
     });
     const data = await rep.json();
     attente.remove();
     if (rep.ok && data.answer) {
-      ajouter("Guide : " + data.answer, "guide");
+      const prefixe = data.mode === "catalogue" ? "Guide (mode catalogue) : " : "Guide : ";
+      ajouter(prefixe + data.answer, "guide");
     } else if (rep.status === 429) {
       ajouter("Trop de questions, réessaie dans une minute.", "guide");
     } else {
@@ -105,9 +106,10 @@ function construire() {
   });
 }
 
-export function ouvrirGuide() {
+export function ouvrirGuide(question = "") {
   declencheur = document.activeElement;
   if (!panneau) construire();
   panneau.hidden = false;
+  if (question) champ.value = question;
   champ.focus();
 }
