@@ -1,0 +1,600 @@
+{
+  "count": 44,
+  "sources": [
+    {
+      "id": "S001",
+      "title": "WHO Director-General's opening remarks at the SAGE media briefing - 2 October 2023",
+      "author": "World Health Organization",
+      "publication_date": "2023-10-02",
+      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-sage-media-briefing---2-october-2023",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Source primaire OMS. Fiabilité très élevée.",
+      "related_achievement_ids": [
+        "HEALTH-001",
+        "HEALTH-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S002",
+      "title": "WHO prequalifies a second malaria vaccine, a significant milestone in prevention of the disease",
+      "author": "World Health Organization",
+      "publication_date": "2023-12-21",
+      "url": "https://www.who.int/news/item/21-12-2023-who-prequalifies-a-second-malaria-vaccine-a-significant-milestone-in-prevention-of-the-disease",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Source primaire OMS (chiffres paludisme 2022, dates de préqualification).",
+      "related_achievement_ids": [
+        "HEALTH-001",
+        "HEALTH-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S003",
+      "title": "Oxford R21/Matrix-M malaria vaccine receives World Health Organization recommendation",
+      "author": "University of Oxford",
+      "publication_date": "2023-10-02",
+      "url": "https://www.ox.ac.uk/news/2023-10-02-oxford-r21matrix-m-malaria-vaccine-receives-world-health-organization-recommendation",
+      "type": "Université (niveau 3)",
+      "reliability": "Communiqué du développeur du vaccin : fiable sur les faits, à croiser avec l'OMS pour l'évaluation.",
+      "related_achievement_ids": [
+        "HEALTH-001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S004",
+      "title": "PATH welcomes WHO recommendation of a second malaria vaccine for young children",
+      "author": "PATH",
+      "publication_date": "2023-10-02",
+      "url": "https://www.path.org/our-impact/media-center/path-welcomes-who-recommendation-of-a-second-malaria-vaccine-for-young-children/",
+      "type": "ONG de santé mondiale (niveau 3)",
+      "reliability": "Partenaire de mise en oeuvre ; utile pour début des essais (2015) et prix pour pays soutenus par Gavi.",
+      "related_achievement_ids": [
+        "HEALTH-001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S005",
+      "title": "FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease",
+      "author": "U.S. Food and Drug Administration",
+      "publication_date": "2023-12-08",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+      "type": "Agence nationale (niveau 1)",
+      "reliability": "Source primaire de l'approbation.",
+      "related_achievement_ids": [
+        "HEALTH-002",
+        "HEALTH-F002"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S006",
+      "title": "FDA approves CRISPR-Cas9 therapy for sickle cell disease",
+      "author": "ASBMB Today",
+      "publication_date": "2023-12-08",
+      "url": "https://asbmb.org/asbmb-today/science/120823/fda-approves-crispr-cas9-therapy-for-sickle-cell",
+      "type": "Société savante (niveau 3)",
+      "reliability": "Bon résumé ; détails du premier patient (2019) et du coût.",
+      "related_achievement_ids": [
+        "HEALTH-002",
+        "HEALTH-F002"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S007",
+      "title": "Statement from CIRM on the FDA Approval of Gene Therapies for Sickle Cell Disease",
+      "author": "California Institute for Regenerative Medicine",
+      "publication_date": "2023-12-14",
+      "url": "https://www.cirm.ca.gov/about-cirm/newsroom/press-releases/statement-from-cirm-on-the-fda-approval-of-gene-therapies-for-sickle-cell-disease",
+      "type": "Agence publique de recherche (niveau 1/3)",
+      "reliability": "Fiable pour le contexte (prévalence, essais en cours).",
+      "related_achievement_ids": [
+        "HEALTH-002",
+        "HEALTH-F002"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S008",
+      "title": "WHO recommends injectable lenacapavir for HIV prevention",
+      "author": "World Health Organization",
+      "publication_date": "2025-07-14",
+      "url": "https://who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Source primaire OMS.",
+      "related_achievement_ids": [
+        "HEALTH-004"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S009",
+      "title": "FDA approval of injectable lenacapavir marks progress for HIV prevention",
+      "author": "World Health Organization",
+      "publication_date": "2025-06-19",
+      "url": "https://www.who.int/news/item/19-06-2025-fda-approval-of-injectable-lenacapavir-marks-progress-for-hiv-prevention",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Source primaire OMS.",
+      "related_achievement_ids": [
+        "HEALTH-004"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S010",
+      "title": "Guidelines on lenacapavir for HIV prevention and testing strategies for long-acting injectable PrEP",
+      "author": "World Health Organization",
+      "publication_date": "2025-07-14",
+      "url": "https://who.int/publications/i/item/9789240111608",
+      "type": "Publication officielle OMS (niveau 1)",
+      "reliability": "Texte de la recommandation.",
+      "related_achievement_ids": [
+        "HEALTH-004"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S011",
+      "title": "WHO issues its first emergency use validation for a COVID-19 vaccine and emphasizes need for equitable global access",
+      "author": "World Health Organization",
+      "publication_date": "2020-12-31",
+      "url": "https://www.who.int/news/item/31-12-2020-who-issues-its-first-emergency-use-validation-for-a-Covid-19-vaccine-and-emphasizes-need-for-equitable-global-access",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Source primaire OMS (liste d'utilisation d'urgence).",
+      "related_achievement_ids": [
+        "HEALTH-003"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S012",
+      "title": "COMIRNATY - WHO Prequalification (Emergency Use Listing)",
+      "author": "World Health Organization",
+      "publication_date": "2020-12-31",
+      "url": "https://extranet.who.int/prequal/vaccines/comirnaty",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Fiche officielle du produit.",
+      "related_achievement_ids": [
+        "HEALTH-003"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S013",
+      "title": "Attention Is All You Need (arXiv:1706.03762)",
+      "author": "Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin",
+      "publication_date": "2017-06-12",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "type": "Article scientifique (niveau 2)",
+      "reliability": "Article original (présenté à NIPS 2017).",
+      "related_achievement_ids": [
+        "TECH-001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S014",
+      "title": "Attention is All You Need (Google Research publication page)",
+      "author": "Google Research",
+      "publication_date": "2017",
+      "url": "https://research.google/pubs/attention-is-all-you-need/",
+      "type": "Laboratoire de recherche (niveau 3)",
+      "reliability": "Page officielle de la publication.",
+      "related_achievement_ids": [
+        "TECH-001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S015",
+      "title": "The Nobel Prize in Chemistry 2024 - Press release",
+      "author": "Royal Swedish Academy of Sciences / NobelPrize.org",
+      "publication_date": "2024-10-09",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+      "type": "Institution scientifique (niveau 1/2)",
+      "reliability": "Source primaire du prix.",
+      "related_achievement_ids": [
+        "TECH-002",
+        "TECH-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S016",
+      "title": "The Paris Agreement (UNFCCC)",
+      "author": "UNFCCC",
+      "publication_date": "2026-01-27",
+      "url": "https://unfccc.int/process-and-meetings/the-Paris-agreement",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Page officielle ; nombre de Parties au 27 janvier 2026.",
+      "related_achievement_ids": [
+        "CLIMATE-001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S017",
+      "title": "Paris Agreement - Introductory note and procedural history",
+      "author": "United Nations Audiovisual Library of International Law (D. Bodansky)",
+      "publication_date": "n.d.",
+      "url": "https://legal.un.org/avl/ha/pa/pa.html",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Note juridique ; dates d'adoption et d'entrée en vigueur.",
+      "related_achievement_ids": [
+        "CLIMATE-001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S018",
+      "title": "The Paris Agreement | United Nations",
+      "author": "United Nations",
+      "publication_date": "n.d.",
+      "url": "https://www.un.org/en/climatechange/paris-agreement",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Page ONU ; bilan mondial (global stocktake) 2023.",
+      "related_achievement_ids": [
+        "CLIMATE-001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S019",
+      "title": "COP15: Nations Adopt Four Goals, 23 Targets for 2030 in Landmark UN Biodiversity Agreement",
+      "author": "Convention on Biological Diversity",
+      "publication_date": "2022-12-19",
+      "url": "https://www.cbd.int/article/cop15-cbd-press-release-final-19dec2022",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Communiqué officiel CBD.",
+      "related_achievement_ids": [
+        "CLIMATE-002",
+        "CLIMATE-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S020",
+      "title": "Kunming-Montreal Global Biodiversity Framework - Adoption",
+      "author": "Convention on Biological Diversity",
+      "publication_date": "2022-12-19",
+      "url": "https://www.cbd.int/biodiversityplan",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Page officielle.",
+      "related_achievement_ids": [
+        "CLIMATE-002",
+        "CLIMATE-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S021",
+      "title": "COP15 ends with landmark biodiversity agreement",
+      "author": "UNEP",
+      "publication_date": "2022-12-19",
+      "url": "https://www.unep.org/news-and-stories/story/cop15-ends-landmark-biodiversity-agreement",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Fiable ; certains chiffres de protection marine diffèrent légèrement de ceux de la CBD.",
+      "related_achievement_ids": [
+        "CLIMATE-002",
+        "CLIMATE-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S022",
+      "title": "NASA Reveals Webb Telescope's First Images of Unseen Universe",
+      "author": "NASA",
+      "publication_date": "2022-07-12",
+      "url": "https://nasa.gov/news-release/nasa-reveals-webb-telescopes-first-images-of-unseen-universe",
+      "type": "Agence spatiale (niveau 1)",
+      "reliability": "Source primaire.",
+      "related_achievement_ids": [
+        "SPACE-001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S023",
+      "title": "First images from Webb telescope reveal unseen Universe",
+      "author": "ESA",
+      "publication_date": "2022-07-12",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Webb/First_images_from_Webb_telescope_reveal_unseen_universe",
+      "type": "Agence spatiale (niveau 1)",
+      "reliability": "Source primaire (partenariat NASA/ESA/CSA).",
+      "related_achievement_ids": [
+        "SPACE-001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S024",
+      "title": "NASA Confirms DART Mission Impact Changed Asteroid's Motion in Space",
+      "author": "NASA",
+      "publication_date": "2022-10-11",
+      "url": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space",
+      "type": "Agence spatiale (niveau 1)",
+      "reliability": "Source primaire.",
+      "related_achievement_ids": [
+        "SPACE-002",
+        "SPACE-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S025",
+      "title": "NASA Confirms DART Mission Impact Changed Asteroid's Motion in Space (JHU APL)",
+      "author": "Johns Hopkins Applied Physics Laboratory",
+      "publication_date": "2022-10-11",
+      "url": "https://www.jhuapl.edu/PressRelease/221011-dart-mission-impact-changed-asteroids-motion-in-space",
+      "type": "Laboratoire de recherche (niveau 3)",
+      "reliability": "Équipe en charge de la mission ; seuil de succès (73 s) et résultat.",
+      "related_achievement_ids": [
+        "SPACE-002",
+        "SPACE-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S026",
+      "title": "Convention on the Rights of Persons with Disabilities (CRPD)",
+      "author": "UN DESA",
+      "publication_date": "n.d.",
+      "url": "https://social.desa.un.org/issues/disability/convention-on-the-rights-of-persons-with-disabilities-crpd",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Page officielle ONU.",
+      "related_achievement_ids": [
+        "SOCIETY-001",
+        "SOCIETY-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S027",
+      "title": "Landmark UN treaty on rights of persons with disabilities enters into force",
+      "author": "UN News",
+      "publication_date": "2008-05",
+      "url": "https://news.un.org/en/story/2008/05/258222",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Article ONU de 2008 : premières ratifications.",
+      "related_achievement_ids": [
+        "SOCIETY-001",
+        "SOCIETY-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S028",
+      "title": "Convention on the Rights of Persons with Disabilities and its Optional Protocol - Procedural history",
+      "author": "United Nations Audiovisual Library of International Law",
+      "publication_date": "2012",
+      "url": "https://legal.un.org/avl/pdf/ha/crpd/crpd_ph_e.pdf",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Historique juridique détaillé.",
+      "related_achievement_ids": [
+        "SOCIETY-001",
+        "SOCIETY-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S029",
+      "title": "Global EV Outlook 2025 - Executive summary",
+      "author": "International Energy Agency",
+      "publication_date": "2025-05-14",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2025/executive-summary",
+      "type": "Organisation internationale (niveau 1)",
+      "reliability": "Rapport de référence (ventes 2024).",
+      "related_achievement_ids": [
+        "TRANSPORT-001",
+        "TRANSPORT-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S030",
+      "title": "Global Energy Review 2026 - Electric vehicles",
+      "author": "International Energy Agency",
+      "publication_date": "2026",
+      "url": "https://www.iea.org/reports/global-energy-review-2026/technology-electric-vehicles",
+      "type": "Organisation internationale (niveau 1)",
+      "reliability": "Données 2025.",
+      "related_achievement_ids": [
+        "TRANSPORT-001",
+        "TRANSPORT-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S031",
+      "title": "Indigenous Languages Decade (2022-2032)",
+      "author": "UNESCO",
+      "publication_date": "n.d.",
+      "url": "https://www.unesco.org/en/decades/indigenous-languages",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Page officielle de la Décennie.",
+      "related_achievement_ids": [
+        "CULTURE-001",
+        "CULTURE-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S032",
+      "title": "Global action plan of the International Decade of Indigenous Languages (2022-2032)",
+      "author": "UNESCO",
+      "publication_date": "2021-11-16",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000379853",
+      "type": "Document officiel UNESCO (niveau 1)",
+      "reliability": "Document de conférence générale.",
+      "related_achievement_ids": [
+        "CULTURE-001",
+        "CULTURE-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S033",
+      "title": "WHO approves injectable HIV drug lenacapavir for high-risk communities",
+      "author": "Business Standard",
+      "publication_date": "2025-07-15",
+      "url": "https://www.business-standard.com/health/who-approves-injectable-hiv-drug-lenacapavir-for-high-risk-communities-125071500667_1.html",
+      "type": "Presse (niveau 4)",
+      "reliability": "Utilisé uniquement pour le prix catalogue américain ; à confirmer par une source officielle.",
+      "related_achievement_ids": [
+        "HEALTH-004"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S034",
+      "title": "'Remarkable' gene-editing treatment for sickle cell disease is approved by FDA",
+      "author": "Fox News",
+      "publication_date": "2023-12-11",
+      "url": "https://www.foxnews.com/health/remarkable-gene-editing-treatment-sickle-cell-disease-approved-fda",
+      "type": "Presse (niveau 4)",
+      "reliability": "Utilisé pour l'autorisation britannique du 16 nov. 2023 et le Nobel 2020 ; à croiser avec la MHRA (étape 2).",
+      "related_achievement_ids": [
+        "HEALTH-002"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S035",
+      "title": "Coronavirus: WHO grants 'emergency validation' to Pfizer-BioNTech's vaccine",
+      "author": "Scroll.in",
+      "publication_date": "2020-12-31",
+      "url": "https://scroll.in/latest/982861/scroll_in",
+      "type": "Presse (niveau 4)",
+      "reliability": "Utilisé pour les dates UK (2 déc.) et FDA (11 déc. 2020) ; à croiser avec MHRA/FDA (étape 2).",
+      "related_achievement_ids": [
+        "HEALTH-003"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S036",
+      "title": "Background document on mRNA vaccine BNT162b2 (Pfizer-BioNTech) against COVID-19",
+      "author": "WHO / SAGE",
+      "publication_date": "2021-01",
+      "url": "https://www.who.int/publications/i/item/background-document-on-mrna-vaccine-bnt162b2-(pfizer-biontech)-against-covid-19",
+      "type": "Publication officielle OMS (niveau 1)",
+      "reliability": "Base des recommandations provisoires de l'OMS.",
+      "related_achievement_ids": [
+        "HEALTH-003"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S037",
+      "title": "More than 1 in 4 cars sold worldwide this year is set to be electric as EV sales continue to grow",
+      "author": "International Energy Agency",
+      "publication_date": "2025-05-14",
+      "url": "https://www.iea.org/news/more-than-one-in-four-cars-sold-worldwide-this-year-is-set-to-be-electric-as-ev-sales-continue-to-grow",
+      "type": "Organisation internationale (niveau 1)",
+      "reliability": "Communiqué IEA.",
+      "related_achievement_ids": [
+        "TRANSPORT-001",
+        "TRANSPORT-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S038",
+      "title": "Global EV Outlook 2025 - Trends in the electric car industry",
+      "author": "International Energy Agency",
+      "publication_date": "2025-05-14",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2025/trends-in-the-electric-car-industry",
+      "type": "Organisation internationale (niveau 1)",
+      "reliability": "Chiffres 2024 détaillés (parc, pétrole déplacé, États-Unis, Inde).",
+      "related_achievement_ids": [
+        "TRANSPORT-001",
+        "TRANSPORT-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S039",
+      "title": "First image from NASA's Webb Telescope is our deepest view of the universe",
+      "author": "National Geographic",
+      "publication_date": "2022-07-11",
+      "url": "https://www.nationalgeographic.com/science/article/first-image-from-nasas-webb-telescope-is-our-deepest-view-of-the-universe",
+      "type": "Presse scientifique (niveau 4)",
+      "reliability": "Contexte uniquement.",
+      "related_achievement_ids": [
+        "SPACE-001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S040",
+      "title": "NASA says it successfully changed asteroid's path in test of planetary defense",
+      "author": "NBC News",
+      "publication_date": "2022-10-11",
+      "url": "https://www.nbcnews.com/science/space/nasa-says-successfully-changed-asteroids-path-test-planetary-defense-rcna51738",
+      "type": "Presse (niveau 4)",
+      "reliability": "Utilisé pour la mission de suivi de l'ESA ; à confirmer sur esa.int (étape 2).",
+      "related_achievement_ids": [
+        "SPACE-002",
+        "SPACE-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S041",
+      "title": "UN General Assembly / UNESCO / DESA - International Decade of Indigenous Languages",
+      "author": "UN Permanent Forum on Indigenous Issues (UN DESA)",
+      "publication_date": "n.d.",
+      "url": "https://unpfii.desa.un.org/recommendations/un-general-assembly-unesco-desa",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Résolution A/RES/74/135 et événement de lancement.",
+      "related_achievement_ids": [
+        "CULTURE-001",
+        "CULTURE-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S042",
+      "title": "WHO press conference on outcomes of SAGE meeting of 25-29 September",
+      "author": "World Health Organization",
+      "publication_date": "2023-10-02",
+      "url": "https://www.who.int/multi-media/details/who-press-conference-on-global-health-issues---2-october-2023",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Transcription de la conférence de presse OMS (efficacité 75 %).",
+      "related_achievement_ids": [
+        "HEALTH-001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S043",
+      "title": "Immunization, Vaccines and Biologicals - Malaria vaccines",
+      "author": "World Health Organization",
+      "publication_date": "2023-10",
+      "url": "https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/malaria",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Recommandation OMS : vaccin à intégrer dans les plans nationaux de lutte.",
+      "related_achievement_ids": [
+        "HEALTH-001",
+        "HEALTH-F001"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "S044",
+      "title": "Historic Paris Agreement on Climate Change: 195 Nations Set Path to Keep Temperature Rise Well Below 2 Degrees Celsius",
+      "author": "UNFCCC",
+      "publication_date": "2015-12-12",
+      "url": "https://unfccc.int/fr/node/13935",
+      "type": "Institution internationale (niveau 1)",
+      "reliability": "Communiqué officiel de l'adoption.",
+      "related_achievement_ids": [
+        "CLIMATE-001"
+      ],
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

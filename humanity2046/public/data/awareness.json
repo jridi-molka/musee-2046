@@ -1,0 +1,128 @@
+{
+  "health": {
+    "awareness_messages": [
+      "Un vaccin n'a d'effet que s'il atteint les enfants qui en ont besoin.",
+      "Les prix des traitements décident de qui est soigné.",
+      "La recherche médicale se construit sur des décennies de travail commun."
+    ],
+    "remaining_problems": [
+      "Accès aux soins dans les pays à faibles ressources.",
+      "Coût des thérapies innovantes.",
+      "Baisse du financement de la santé mondiale."
+    ],
+    "actions_today": [
+      "Se tenir informé et se faire vacciner selon les recommandations officielles.",
+      "Soutenir des associations de santé mondiale.",
+      "Partager des informations de santé fiables."
+    ],
+    "inspiring_message_2046_to_2066": "En 2046, soigner s'est rapproché de guérir pour beaucoup ; en 2066, la question sera : pour tous ?"
+  },
+  "technology": {
+    "awareness_messages": [
+      "Une technologie puissante demande des règles et de la vigilance.",
+      "Comprendre l'IA est une compétence citoyenne.",
+      "Le numérique doit rester au service de l'humain."
+    ],
+    "remaining_problems": [
+      "Fiabilité et biais des systèmes d'IA.",
+      "Fracture numérique.",
+      "Consommation d'énergie du calcul."
+    ],
+    "actions_today": [
+      "Vérifier les sources avant de partager.",
+      "Se former aux bases de l'IA et de la cybersécurité.",
+      "Choisir des services respectueux des données personnelles."
+    ],
+    "inspiring_message_2046_to_2066": "Les outils de 2046 seront ce que nous en aurons fait ; ceux de 2066 dépendent de nos choix d'aujourd'hui."
+  },
+  "climate": {
+    "awareness_messages": [
+      "Les accords n'ont de valeur que s'ils sont appliqués.",
+      "Protéger la nature protège aussi l'économie et la santé.",
+      "Le financement est le nerf de la transition."
+    ],
+    "remaining_problems": [
+      "Écart entre engagements et actions.",
+      "Déficit de financement pour la biodiversité.",
+      "Inégalités face aux impacts du climat."
+    ],
+    "actions_today": [
+      "Réduire gaspillage alimentaire, énergie et transport polluant.",
+      "Soutenir la restauration d'espaces naturels locaux.",
+      "Voter et s'informer sur les politiques climatiques."
+    ],
+    "inspiring_message_2046_to_2066": "En 2046, la planète peut respirer ; en 2066, nos petits-enfants jugeront ce que nous avons fait."
+  },
+  "space": {
+    "awareness_messages": [
+      "Observer l'univers nous apprend à protéger la Terre.",
+      "La science ouverte profite à tous.",
+      "L'espace est un bien commun à gérer avec prudence."
+    ],
+    "remaining_problems": [
+      "Débris orbitaux.",
+      "Coût et coopération des grandes missions.",
+      "Préparer la défense contre les astéroïdes."
+    ],
+    "actions_today": [
+      "Observer le ciel et soutenir les clubs d'astronomie.",
+      "S'intéresser aux sciences et aux données ouvertes.",
+      "Défendre un usage pacifique et durable de l'espace."
+    ],
+    "inspiring_message_2046_to_2066": "Ce que nous voyons dans le ciel en 2046 définira les questions de 2066."
+  },
+  "society": {
+    "awareness_messages": [
+      "Les droits écrits doivent devenir des droits vécus.",
+      "L'inclusion profite à tout le monde.",
+      "Rien sur nous sans nous : écouter les personnes concernées."
+    ],
+    "remaining_problems": [
+      "Écart entre textes et pratiques.",
+      "Accessibilité des lieux et services numériques.",
+      "Inégalités d'accès à l'éducation, à l'eau et aux soins."
+    ],
+    "actions_today": [
+      "Rendre ses propres contenus et événements accessibles.",
+      "Soutenir des associations de défense des droits.",
+      "Rester attentif aux obstacles que les autres rencontrent."
+    ],
+    "inspiring_message_2046_to_2066": "Une société vraiment inclusive en 2066 se prépare par des gestes simples dès aujourd'hui."
+  },
+  "transport": {
+    "awareness_messages": [
+      "Un transport propre doit aussi être accessible.",
+      "Les villes peuvent être conçues pour les personnes, pas seulement pour les voitures.",
+      "La transition dépend d'énergies propres."
+    ],
+    "remaining_problems": [
+      "Prix des véhicules et inégalités d'accès.",
+      "Réseaux électriques et bornes.",
+      "Impact des minerais et des batteries."
+    ],
+    "actions_today": [
+      "Privilégier marche, vélo et transports publics.",
+      "Partager les trajets.",
+      "Faire durer ses véhicules et recycler ses batteries."
+    ],
+    "inspiring_message_2046_to_2066": "Les villes de 2046 seront plus calmes si nous le décidons ; en 2066, elles seront une référence."
+  },
+  "culture": {
+    "awareness_messages": [
+      "Une langue qui disparaît est un savoir qui disparaît.",
+      "Le patrimoine appartient aux communautés qui le portent.",
+      "L'accès au savoir est un levier d'égalité."
+    ],
+    "remaining_problems": [
+      "Langues menacées.",
+      "Données culturelles et propriété des communautés.",
+      "Fracture numérique dans l'éducation."
+    ],
+    "actions_today": [
+      "Apprendre et transmettre une langue de sa famille ou de sa région.",
+      "Contribuer à des projets de savoirs ouverts.",
+      "Respecter les droits des communautés sur leur culture."
+    ],
+    "inspiring_message_2046_to_2066": "Un musée de 2046 reste vivant si chaque visiteur devient transmetteur en 2066."
+  }
+}
