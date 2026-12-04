@@ -1,26 +1,46 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Frise — Musée 2046</title>
-  </head>
-  <body>
-    <a class="skip" href="#contenu">Aller au contenu</a>
-
-    <header class="site-header">
-      <a href="/" class="logo">Musée 2046</a>
-      <nav aria-label="Navigation principale">
-        <a href="/frise.html">Frise</a>
-        <a href="/copilote.html">Le Guide</a>
-      </nav>
-    </header>
-
-    <main id="contenu">
-      <h1>Frise 2006 → 2046</h1>
-      <p>La frise arrive ici (M3).</p>
-    </main>
-
-    <script type="module" src="/src/pages.js"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Frise · Musée 2046</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body data-page="frise">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header>
+    <nav class="menu" aria-label="Navigation principale">
+      <a href="/index.html">Retour au Hall</a>
+      <a href="/salle.html">Plan du musée</a>
+      <a href="/frise.html">Frise</a>
+    </nav>
+  </header>
+  <main id="contenu" tabindex="-1">
+    <section class="panneau" aria-labelledby="titre">
+      <h1 id="titre">Frise 2006 → 2046</h1>
+      <div id="vue"></div>
+      <div data-contenu>
+        <form id="filtres" class="filtres" role="search">
+          <label>Mot-clé <input type="search" name="q" autocomplete="off"></label>
+          <label>Salle <select name="salle"><option value="">Toutes</option></select></label>
+          <label>Période <select name="periode"><option value="">Toutes</option><option value="reel">Réel (2006-2026)</option><option value="futur">Futur (2026-2046)</option></select></label>
+          <label>Type <select name="type"><option value="">Tous</option></select></label>
+          <button class="bouton" type="reset">Réinitialiser</button>
+        </form>
+      </div>
+      <p class="statut" id="statut" role="status">Récupération des souvenirs…</p>
+      <div data-contenu>
+        <h2>2006 → 2026 · Réel</h2>
+        <ol class="frise" id="liste-reel"></ol>
+        <h2 class="seuil">2026 → 2046 · Futur</h2>
+        <ol class="frise futur" id="liste-futur"></ol>
+      </div>
+      <noscript><p>JavaScript est nécessaire pour afficher la frise.</p></noscript>
+    </section>
+  </main>
+  <footer class="pied"><p>Musée 2046 · Nuit de l’Info</p></footer>
+  <script type="module" src="/src/pages.js"></script>
+</body>
 </html>
